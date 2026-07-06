@@ -1,0 +1,8 @@
+0.6
+2019.2
+Nov  6 2019
+21:57:16
+C:/Users/liuxx/Desktop/small_term/NAND_writer/NAND_writer.srcs/sim_1/new/tb_nand_writer.v,1783149743,systemVerilog,,,,tb_nand_writer,,,,,,,,
+C:/Users/liuxx/Desktop/small_term/NAND_writer/NAND_writer.srcs/sources_1/new/nand_writer_core.v,1783309542,systemVerilog,,C:/Users/liuxx/Desktop/small_term/NAND_writer/NAND_writer.srcs/sources_1/new/nand_writer_top.v,,nand_writer_core,,,,,,,,
+C:/Users/liuxx/Desktop/small_term/NAND_writer/NAND_writer.srcs/sources_1/new/nand_writer_top.v,1783149742,systemVerilog,,C:/Users/liuxx/Desktop/small_term/NAND_writer/NAND_writer.srcs/sim_1/new/tb_nand_writer.v,,nand_writer_top,,,,,,,,
+C:/Users/liuxx/Desktop/small_term/NAND_writer/NAND_writer.srcs/sources_1/new/payload_rom.v,1783309835,systemVerilog,,C:/Users/liuxx/Desktop/small_term/NAND_writer/NAND_writer.srcs/sources_1/new/nand_writer_core.v,,payload_rom,,,,,,,,

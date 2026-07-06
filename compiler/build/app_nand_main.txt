@@ -1,0 +1,10 @@
+source=C:\Users\liuxx\Desktop\small_term\NAND_writer\compiler\build\app.bin
+output=C:\Users\liuxx\Desktop\small_term\NAND_writer\compiler\build\app_nand_main.bin
+format=2048-byte-main-area-pages
+magic=0x4e424f54
+payload_bytes=2489
+payload_words=623
+pages=3
+max_pages=64
+load_address=0x80000000
+entry_address=0x80000000

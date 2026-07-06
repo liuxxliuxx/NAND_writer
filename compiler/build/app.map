@@ -1,0 +1,133 @@
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 /tmp/cc14WowT.o
+ .data          0x0000000000000000        0x0 /tmp/cc14WowT.o
+ .bss           0x0000000000000000        0x0 /tmp/cc14WowT.o
+ .text          0x0000000000000000        0x0 /tmp/ccG2R3af.o
+ .data          0x0000000000000000        0x0 /tmp/ccG2R3af.o
+ .bss           0x0000000000000000        0x0 /tmp/ccG2R3af.o
+ .text.vga_draw_frame
+                0x0000000000000000       0x38 /tmp/ccG2R3af.o
+ .text.vga_getc_xy
+                0x0000000000000000       0x74 /tmp/ccG2R3af.o
+ .text.ps2_status
+                0x0000000000000000       0x30 /tmp/ccG2R3af.o
+ .text.ps2_getchar_nonblock
+                0x0000000000000000       0x50 /tmp/ccG2R3af.o
+ .text.ps2_getchar
+                0x0000000000000000       0x48 /tmp/ccG2R3af.o
+ .comment       0x0000000000000000       0x3b /tmp/ccG2R3af.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccG2R3af.o
+ .text          0x0000000000000000        0x0 /tmp/ccMfIN9B.o
+ .data          0x0000000000000000        0x0 /tmp/ccMfIN9B.o
+ .bss           0x0000000000000000        0x0 /tmp/ccMfIN9B.o
+ .text.memcpy   0x0000000000000000       0x70 /tmp/ccMfIN9B.o
+ .text.memset   0x0000000000000000       0x6c /tmp/ccMfIN9B.o
+ .text.strlen   0x0000000000000000       0x50 /tmp/ccMfIN9B.o
+ .text.strcmp   0x0000000000000000       0x98 /tmp/ccMfIN9B.o
+ .text.putchar  0x0000000000000000       0x48 /tmp/ccMfIN9B.o
+ .text.puts     0x0000000000000000       0x3c /tmp/ccMfIN9B.o
+ .comment       0x0000000000000000       0x3b /tmp/ccMfIN9B.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccMfIN9B.o
+ .text          0x0000000000000000        0x0 /tmp/ccIWK8o0.o
+ .data          0x0000000000000000        0x0 /tmp/ccIWK8o0.o
+ .bss           0x0000000000000000        0x0 /tmp/ccIWK8o0.o
+ .comment       0x0000000000000000       0x3b /tmp/ccIWK8o0.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccIWK8o0.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+DDR              0x0000000080000000 0x0000000001000000 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /tmp/cc14WowT.o
+LOAD /tmp/ccG2R3af.o
+LOAD /tmp/ccMfIN9B.o
+LOAD /tmp/ccIWK8o0.o
+LOAD /mnt/c/Users/liuxx/Downloads/loongson-gnu-toolchain-8.3-x86_64-loongarch32r-linux-gnusf-v2.0/bin/../lib/gcc/loongarch32r-linux-gnusf/8.3.0/libgcc.a
+                0x0000000080000000                . = ORIGIN (DDR)
+
+.text           0x0000000080000000      0x94c
+ *(.text.start)
+ .text.start    0x0000000080000000       0x2c /tmp/cc14WowT.o
+                0x0000000080000000                _start
+ *(.text .text.*)
+ .text.mmio_write32
+                0x000000008000002c       0x30 /tmp/ccG2R3af.o
+ .text.mmio_read32
+                0x000000008000005c       0x28 /tmp/ccG2R3af.o
+ .text.vga_addr
+                0x0000000080000084       0x44 /tmp/ccG2R3af.o
+ .text.vga_wait_idle
+                0x00000000800000c8       0x40 /tmp/ccG2R3af.o
+ .text.vga_clear
+                0x0000000080000108       0x38 /tmp/ccG2R3af.o
+                0x0000000080000108                vga_clear
+ .text.vga_putc_xy
+                0x0000000080000140       0x70 /tmp/ccG2R3af.o
+                0x0000000080000140                vga_putc_xy
+ .text.vga_puts_xy
+                0x00000000800001b0       0x7c /tmp/ccG2R3af.o
+                0x00000000800001b0                vga_puts_xy
+ .text.uart_putc
+                0x000000008000022c       0x54 /tmp/ccG2R3af.o
+                0x000000008000022c                uart_putc
+ .text.uart_puts
+                0x0000000080000280       0x6c /tmp/ccG2R3af.o
+                0x0000000080000280                uart_puts
+ .text.timer_read
+                0x00000000800002ec       0x30 /tmp/ccG2R3af.o
+                0x00000000800002ec                timer_read
+ .text.delay_cycles
+                0x000000008000031c       0x4c /tmp/ccG2R3af.o
+                0x000000008000031c                delay_cycles
+ .text.delay_ms
+                0x0000000080000368       0x4c /tmp/ccG2R3af.o
+                0x0000000080000368                delay_ms
+ .text.led_write
+                0x00000000800003b4       0x3c /tmp/ccG2R3af.o
+                0x00000000800003b4                led_write
+ .text.diag_write
+                0x00000000800003f0       0x38 /tmp/ccG2R3af.o
+                0x00000000800003f0                diag_write
+ .text.print_unsigned
+                0x0000000080000428      0x164 /tmp/ccMfIN9B.o
+ .text.print_signed
+                0x000000008000058c       0x70 /tmp/ccMfIN9B.o
+ .text.printf   0x00000000800005fc      0x294 /tmp/ccMfIN9B.o
+                0x00000000800005fc                printf
+ .text.main     0x0000000080000890       0xbc /tmp/ccIWK8o0.o
+                0x0000000080000890                main
+
+.rodata         0x000000008000094c       0x6d
+ *(.rodata .rodata.*)
+ .rodata        0x000000008000094c        0x7 /tmp/ccMfIN9B.o
+ *fill*         0x0000000080000953        0x1 
+ .rodata        0x0000000080000954       0x65 /tmp/ccIWK8o0.o
+
+.data
+ *(.data .data.*)
+ *(.sdata .sdata.*)
+                0x00000000800009bc                . = ALIGN (0x4)
+                0x00000000800009bc                __bss_start = .
+
+.bss
+ *(.bss .bss.*)
+ *(.sbss .sbss.*)
+ *(COMMON)
+                0x00000000800009bc                . = ALIGN (0x4)
+                0x00000000800009bc                __bss_end = .
+                [!provide]                        PROVIDE (__stack_top = 0x81000000)
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+OUTPUT(/mnt/c/Users/liuxx/Desktop/small_term/NAND_writer/compiler/build/app.elf elf32-loongarch)

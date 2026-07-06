@@ -1,0 +1,1 @@
+"tb_nand_writer" -s "tb_nand_writer_sim" 

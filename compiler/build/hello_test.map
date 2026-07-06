@@ -1,0 +1,126 @@
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 /tmp/ccDtDsw3.o
+ .data          0x0000000000000000        0x0 /tmp/ccDtDsw3.o
+ .bss           0x0000000000000000        0x0 /tmp/ccDtDsw3.o
+ .text          0x0000000000000000        0x0 /tmp/cc5EhJCU.o
+ .data          0x0000000000000000        0x0 /tmp/cc5EhJCU.o
+ .bss           0x0000000000000000        0x0 /tmp/cc5EhJCU.o
+ .text.vga_draw_frame
+                0x0000000000000000       0x20 /tmp/cc5EhJCU.o
+ .text.vga_putc_xy
+                0x0000000000000000       0x40 /tmp/cc5EhJCU.o
+ .text.vga_getc_xy
+                0x0000000000000000       0x60 /tmp/cc5EhJCU.o
+ .text.ps2_status
+                0x0000000000000000       0x10 /tmp/cc5EhJCU.o
+ .text.ps2_getchar_nonblock
+                0x0000000000000000       0x30 /tmp/cc5EhJCU.o
+ .text.ps2_getchar
+                0x0000000000000000       0x30 /tmp/cc5EhJCU.o
+ .text.delay_cycles
+                0x0000000000000000       0x20 /tmp/cc5EhJCU.o
+ .comment       0x0000000000000000       0x3b /tmp/cc5EhJCU.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc5EhJCU.o
+ .text          0x0000000000000000        0x0 /tmp/cc7OxwXM.o
+ .data          0x0000000000000000        0x0 /tmp/cc7OxwXM.o
+ .bss           0x0000000000000000        0x0 /tmp/cc7OxwXM.o
+ .text.memcpy   0x0000000000000000       0x30 /tmp/cc7OxwXM.o
+ .text.memset   0x0000000000000000       0x30 /tmp/cc7OxwXM.o
+ .text.strlen   0x0000000000000000       0x30 /tmp/cc7OxwXM.o
+ .text.strcmp   0x0000000000000000       0x60 /tmp/cc7OxwXM.o
+ .text.putchar  0x0000000000000000       0x30 /tmp/cc7OxwXM.o
+ .text.puts     0x0000000000000000       0x30 /tmp/cc7OxwXM.o
+ .comment       0x0000000000000000       0x3b /tmp/cc7OxwXM.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/cc7OxwXM.o
+ .text          0x0000000000000000        0x0 /tmp/ccLGRYCG.o
+ .data          0x0000000000000000        0x0 /tmp/ccLGRYCG.o
+ .bss           0x0000000000000000        0x0 /tmp/ccLGRYCG.o
+ .comment       0x0000000000000000       0x3b /tmp/ccLGRYCG.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /tmp/ccLGRYCG.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+DDR              0x0000000080000000 0x0000000001000000 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /tmp/ccDtDsw3.o
+LOAD /tmp/cc5EhJCU.o
+LOAD /tmp/cc7OxwXM.o
+LOAD /tmp/ccLGRYCG.o
+LOAD /mnt/c/Users/liuxx/Downloads/loongson-gnu-toolchain-8.3-x86_64-loongarch32r-linux-gnusf-v2.0/bin/../lib/gcc/loongarch32r-linux-gnusf/8.3.0/libgcc.a
+                0x0000000080000000                . = ORIGIN (DDR)
+
+.text           0x0000000080000000      0x5a0
+ *(.text.start)
+ .text.start    0x0000000080000000       0x2c /tmp/ccDtDsw3.o
+                0x0000000080000000                _start
+ *(.text .text.*)
+ *fill*         0x000000008000002c        0x4 
+ .text.vga_clear
+                0x0000000080000030       0x20 /tmp/cc5EhJCU.o
+                0x0000000080000030                vga_clear
+ .text.vga_puts_xy
+                0x0000000080000050       0x80 /tmp/cc5EhJCU.o
+                0x0000000080000050                vga_puts_xy
+ .text.uart_putc
+                0x00000000800000d0       0x30 /tmp/cc5EhJCU.o
+                0x00000000800000d0                uart_putc
+ .text.uart_puts
+                0x0000000080000100       0x70 /tmp/cc5EhJCU.o
+                0x0000000080000100                uart_puts
+ .text.timer_read
+                0x0000000080000170       0x10 /tmp/cc5EhJCU.o
+                0x0000000080000170                timer_read
+ .text.delay_ms
+                0x0000000080000180       0x30 /tmp/cc5EhJCU.o
+                0x0000000080000180                delay_ms
+ .text.led_write
+                0x00000000800001b0       0x10 /tmp/cc5EhJCU.o
+                0x00000000800001b0                led_write
+ .text.diag_write
+                0x00000000800001c0       0x10 /tmp/cc5EhJCU.o
+                0x00000000800001c0                diag_write
+ .text.print_unsigned
+                0x00000000800001d0       0xf0 /tmp/cc7OxwXM.o
+ .text.printf   0x00000000800002c0      0x240 /tmp/cc7OxwXM.o
+                0x00000000800002c0                printf
+ .text.startup.main
+                0x0000000080000500       0xa0 /tmp/ccLGRYCG.o
+                0x0000000080000500                main
+
+.rodata         0x00000000800005a0       0x70
+ *(.rodata .rodata.*)
+ .rodata.printf.str1.4
+                0x00000000800005a0        0x7 /tmp/cc7OxwXM.o
+ *fill*         0x00000000800005a7        0x1 
+ .rodata.main.str1.4
+                0x00000000800005a8       0x68 /tmp/ccLGRYCG.o
+                                         0x65 (size before relaxing)
+
+.data
+ *(.data .data.*)
+ *(.sdata .sdata.*)
+                0x0000000080000610                . = ALIGN (0x4)
+                0x0000000080000610                __bss_start = .
+
+.bss
+ *(.bss .bss.*)
+ *(.sbss .sbss.*)
+ *(COMMON)
+                0x0000000080000610                . = ALIGN (0x4)
+                0x0000000080000610                __bss_end = .
+                [!provide]                        PROVIDE (__stack_top = 0x81000000)
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+OUTPUT(/mnt/c/Users/liuxx/Desktop/small_term/NAND_writer/compiler/build/hello_test.elf elf32-loongarch)

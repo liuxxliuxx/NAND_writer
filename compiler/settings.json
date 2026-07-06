@@ -1,0 +1,13 @@
+{
+  "toolchain_dir": "C:\\Users\\liuxx\\Downloads\\loongson-gnu-toolchain-8.3-x86_64-loongarch32r-linux-gnusf-v2.0\\bin",
+  "output_dir": "C:\\Users\\liuxx\\Desktop\\small_term\\NAND_writer\\compiler\\build",
+  "app_name": "app",
+  "load_address": "0x80000000",
+  "entry_address": "0x80000000",
+  "stack_top": "0x81000000",
+  "max_pages": "64",
+  "opt": "-O0",
+  "sources": [
+    "C:\\Users\\liuxx\\Desktop\\small_term\\NAND_writer\\compiler\\examples\\hello.c"
+  ]
+}
