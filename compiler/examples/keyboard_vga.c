@@ -1,45 +1,25 @@
 #include "board.h"
-#include "mini_libc.h"
 
 int main(void)
 {
-    unsigned int x = 0;
-    unsigned int y = 2;
+    uint8_t x = 0u, y = 2u;
+    VGAInit();
+    VGAWriteString(0, 0, "PS/2 Set-2 keyboard echo");
+    UARTWriteString("keyboard ready\n");
+    LEDWrite(0x0055u);
 
-    vga_clear();
-    vga_puts_xy(0, 0, "PS/2 keyboard echo");
-    vga_puts_xy(0, 1, "Typed chars appear below and on UART.");
-    uart_puts("keyboard_vga ready\n");
-    led_write(0x55);
-
-    while (1) {
-        int ch = ps2_getchar_nonblock();
-        if (ch < 0) {
-            continue;
-        }
-        uart_putc((char)ch);
+    for (;;) {
+        char ch;
+        if (!PS2TryReadChar(&ch)) continue;
+        UARTWriteChar(ch);
         if (ch == '\r') {
-            x = 0;
-            if (++y >= VGA_ROWS) {
-                y = 2;
-                vga_clear();
-            }
-            continue;
-        }
-        if (ch == '\b') {
-            if (x != 0) {
-                --x;
-                vga_putc_xy(x, y, ' ');
-            }
-            continue;
-        }
-        vga_putc_xy(x, y, (char)ch);
-        if (++x >= VGA_COLS) {
-            x = 0;
-            if (++y >= VGA_ROWS) {
-                y = 2;
-                vga_clear();
-            }
+            x = 0u;
+            if (++y >= VGA_ROWS) { VGAInit(); y = 2u; }
+        } else if (ch == '\b') {
+            if (x) VGAWrite(--x, y, ' ');
+        } else {
+            VGAWrite(x++, y, ch);
+            if (x >= VGA_COLS) { x = 0u; if (++y >= VGA_ROWS) { VGAInit(); y = 2u; } }
         }
     }
 }

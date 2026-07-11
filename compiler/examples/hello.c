@@ -3,18 +3,17 @@
 
 int main(void)
 {
-    unsigned int blink = 0;
+    uint16_t value = 0x1234u;
+    VGAInit();
+    VGAWriteString(0, 0, "Booted from NAND at 0x1c000000");
+    UARTWriteString("NAND boot application ready\n");
+    SEGWriteText("HELLO-01");
 
-    vga_clear();
-    vga_puts_xy(0, 0, "Hello from DDR NAND boot");
-    vga_puts_xy(0, 1, "UART: 115200 8N1");
-    uart_puts("hello: booted at 0x80000000\n");
-
-    while (1) {
-        led_write((uint8_t)blink);
-        diag_write(0x80000000u | (blink & 0xffu));
-        printf("timer=%08x led=%02x\n", timer_read(), blink & 0xffu);
-        blink++;
-        delay_ms(500);
+    for (;;) {
+        LEDWrite(value);
+        SEGWriteHex(value);
+        printf("timer=%08x led=%04x\n", TimerRead(), value);
+        value = (uint16_t)(value + 0x1111u);
+        DelayMs(500u);
     }
 }

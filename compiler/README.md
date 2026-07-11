@@ -1,340 +1,181 @@
-# LoongArch C 编译 + NAND Payload 工具
+# NAND_writer LoongArch32 编译器与板级 SDK
 
-这个目录提供一个面向板级裸机程序的图形化工具。你只需要写 C/ASM 源码，工具会完成：
+此工具把裸机 C 程序链接到当前 CPU 的 DDR 启动地址，检查每一条可执行机器指令，生成带长度和 CRC32 的 NAND 镜像，并可在所有检查通过后更新 NAND_writer 的 `payload_rom.v`。
 
-- 调用 WSL 里的 `loongarch32r-linux-gnusf-*` 交叉编译器。
-- 生成 `ELF / BIN / MAP / DIS / SIZE`。
-- 把程序打包成 NAND_writer 使用的 2048B/page 主数据镜像。
-- 更新 `NAND_writer.srcs/sources_1/new/payload_rom.v` 和 `payload_meta.txt`。
+## 1. 环境和启动
 
-它不会生成 `.bit`，也不会调用 Vivado。更新 `payload_rom.v` 以后，你仍然按原来的 NAND_writer/Vivado 流程生成或使用烧写器 bitstream。
-
-## 当前推荐启动链路
-
-现在推荐使用 `Full_pipeline_CPU` 的本地 ROM loader 模式：
-
-```verilog
-// `define BOARD_EXP0_SELFTEST
-`define BOARD_NAND_LOADER
-```
-
-CPU 仍从老的稳定入口 `0x1c000000` 复位启动。`0x1c000000` 里放一个很小的 loader，它会：
-
-1. 通过 NAND MMIO 读 page 0 header。
-2. 从 page 1 开始读取程序内容。
-3. 把程序复制到 DDR `0x80000000`。
-4. 跳转到 header 里的 entry address，默认也是 `0x80000000`。
-
-这条路径避免了直接让硬件 boot DMA 控制 CPU reset 和 DDR reset 的复杂互锁，也保留了你原来能驱动 VGA 的本地 ROM 启动基础。
-
-## 1. 启动 GUI
-
-在 Windows PowerShell 里进入 NAND_writer 目录：
-
-```powershell
-cd C:\Users\liuxx\Desktop\small_term\NAND_writer
-py compiler_gui.py
-```
-
-窗口默认会加载示例：
-
-```text
-compiler\examples\hello.c
-```
-
-## 2. 选择交叉编译工具链
-
-工具链目录请选择 `bin` 目录，例如：
+交叉工具链默认目录：
 
 ```text
 C:\Users\liuxx\Downloads\loongson-gnu-toolchain-8.3-x86_64-loongarch32r-linux-gnusf-v2.0\bin
 ```
 
-GUI 后端会自动把 Windows 路径转换成 WSL 路径，例如：
+工具实际通过 WSL 调用该目录下的 `loongarch32r-linux-gnusf-gcc`、`readelf`、`objdump`、`objcopy` 和 `size`。先在 PowerShell 中确认：
 
-```text
-/mnt/c/Users/liuxx/Downloads/loongson-gnu-toolchain-8.3-x86_64-loongarch32r-linux-gnusf-v2.0/bin
+```powershell
+wsl /mnt/c/Users/liuxx/Downloads/loongson-gnu-toolchain-8.3-x86_64-loongarch32r-linux-gnusf-v2.0/bin/loongarch32r-linux-gnusf-gcc --version
+python compiler_gui.py
 ```
 
-实际调用的工具包括：
+GUI 中只需选择工具链、输出目录和 C 源文件。加载地址、入口、栈顶和最大页数是硬件契约，不能修改：
 
-```text
-loongarch32r-linux-gnusf-gcc
-loongarch32r-linux-gnusf-objcopy
-loongarch32r-linux-gnusf-objdump
-loongarch32r-linux-gnusf-size
+| 项目 | 固定值 |
+|---|---:|
+| 加载地址 / ELF 入口 | `0x1c000000` |
+| 栈顶 | `0x1cfff000` |
+| NAND 页大小 | 2048 字节 |
+| 最大页数 | 64（1 页头部 + 63 页程序） |
+| 最大程序大小 | 129024 字节 |
+
+命令行示例：
+
+```powershell
+python compiler\build_app.py all --source compiler\examples\hello.c --app-name hello
 ```
 
-## 3. GUI 参数说明
+`build` 只编译和检查；`all` 在同一次进程内依次完成 ELF 构建、原始可执行节 ISA 检查、`objcopy`、Boot v1 打包和 ROM 更新。GUI 只提供这两个安全入口。
 
-- `工具链目录`：LoongArch 交叉编译器的 `bin` 目录。
-- `输出目录`：生成 `app.elf/app.bin/app.dis` 等文件的位置。
-- `程序名`：输出文件名前缀，默认 `app`。
-- `优化`：`-O0/-O1/-O2/-Os`。调试建议先用 `-O0`。
-- `最大页数`：默认 64 页。每页 2048B 主数据，总主数据 128KiB。
-- `load`：程序复制到 DDR 的地址，默认 `0x80000000`。
-- `entry`：loader 复制完成后跳转的入口，默认 `0x80000000`。
-- `stack`：C 运行时设置的栈顶，默认 `0x81000000`。
-- `源文件`：可以添加一个或多个 `.c/.S/.s` 文件。
+`pack` 是命令行低级工具，只把指定 `.bin` 打包成 NAND Boot v1 文件，**不会更新** `payload_rom.v`。它适合检查镜像格式，不得代替 `all` 生成生产烧录 ROM：
 
-按钮含义：
+```powershell
+python compiler\build_app.py pack --input-bin compiler\build\app.bin --payload compiler\build\app_nand_main.bin
+```
 
-- `编译`：只生成 ELF/BIN/MAP/DIS/SIZE。
-- `生成 NAND Payload`：把已有 BIN 打包成 `app_nand_main.bin`。
-- `更新 payload_rom.v`：把已有 payload 写入 NAND_writer 的 ROM。
-- `一键编译并更新 ROM`：依次完成编译、打包、更新 ROM。
+`--input-bin` 和 `--payload` 只允许用于 `pack`；`all` 强制使用本次构建目录中的 `.bin` 和镜像路径。即使在 `pack` 中，工具也会拒绝把输出路径指向生产 `payload_rom.v` 或 `payload_meta.txt`。
 
-## 4. 写 C 程序
+没有独立的 `update-rom` 操作。ROM 生成器要求同时提供本次构建的 ELF 和 `objcopy` binary，会重新执行原始机器码白名单检查，并逐字节证明 ELF、binary 和 Boot payload 一致。任一步失败都不会替换原来的 `payload_rom.v`。
 
-裸机程序不使用 Linux 系统调用，也不依赖完整 libc。最小例子：
+## 2. NAND Boot v1 镜像
+
+第 0 页前 32 字节是八个 32 位小端字段，其余字节填 `0xff`；程序从第 1 页开始，末页填 `0xff`：
+
+| 偏移 | 字段 | 值/含义 |
+|---:|---|---|
+| `0x00` | magic | `0x4e424f54` (`NBOT`) |
+| `0x04` | version | `1` |
+| `0x08` | payload_bytes | 实际程序字节数 |
+| `0x0c` | load | `0x1c000000` |
+| `0x10` | entry | `0x1c000000` |
+| `0x14` | crc32 | 仅覆盖实际程序字节 |
+| `0x18` | flags | `0` |
+| `0x1c` | reserved | `0` |
+
+CRC 为 reflected CRC-32：多项式 `0xedb88320`，初值和最终异或均为 `0xffffffff`。Python 的 `zlib.crc32(payload)` 产生相同结果。CRC 不包含头部和页尾的 `0xff`。
+
+## 3. MMIO 映射
+
+| 外设 | 基址 | 主要寄存器 |
+|---|---:|---|
+| PS/2 | `0x1fe00000` | `+0` 状态，`+4` FIFO 数据，`+8` 清错误 |
+| VGA | `0x1fe10000` | 字符索引 `((y*80+x)<<2)`，清屏命令为 `0xfff<<2` |
+| Timer | `0x1fe20000` | 25 MHz 自由运行计数器 |
+| UART | `0x1fe30000` | 状态/发送数据，115200 8N1 |
+| 数码管 | `0x1fe50000` | `+0/+4` 八个段码，`+8` 位使能，`+0xc` Boot 状态 |
+| LED | `0x1fe60000` | 低 16 位逻辑灯值 |
+
+LED 和数码管 API 使用逻辑极性：`1` 表示点亮。`LEDWrite()` 的 bit0 对应最左侧 LED。数码管 digit0 也是最左位；段码 bit0..7 依次为 A、B、C、D、E、F、G、DP。
+
+## 4. LED 和数码管
 
 ```c
-#include "board.h"
-#include "mini_libc.h"
+LEDWrite(0x1234);       /* 按二进制点亮 16 个 LED */
+LEDClear();
 
-int main(void)
-{
-    diag_write(0x80000001);
-    vga_clear();
-    vga_puts_xy(0, 0, "hello from DDR");
-    uart_puts("hello uart\n");
-    led_write(0xff);
+SEGWriteHex(0x1234);    /* 显示 00001234 */
+SEGWriteText("B0070000");
+SEGWriteChar(0, 'A', 1); /* 最左位显示 A，并点亮小数点 */
+SEGClear();
+```
 
-    while (1) {
-    }
+文本支持数字、A-F、H、L、P、U、`-` 和空格；小写自动转大写，其他字符显示为空。`SEGWriteText` 总是重写全部八位，不足八位时右侧补空格，超过八位时截断。
+
+## 5. VGA
+
+VGA 固定为 640x480、80 列 x 30 行、每字符 8x16 像素，无需也不能在软件中改变分辨率。
+
+```c
+VGAInit();                         /* 当前等同于清屏 */
+VGAWrite(10, 5, 'A');              /* 覆盖该坐标原字符 */
+VGAWriteString(0, 0, "Hello VGA");
+VGAClear();
+```
+
+坐标原点在左上角，x 范围 0..79，y 范围 0..29。越界写入会被忽略。兼容接口 `vga_putc_xy`、`vga_puts_xy`、`vga_getc_xy`、`vga_clear` 仍可使用。
+
+## 6. PS/2 键盘
+
+硬件 FIFO 输出经过起始位、奇校验和停止位检查的原始 Set-2 扫描码。SDK 处理 `F0` 断码、`E0` 扩展前缀、左右 Shift 和 Caps Lock，并产生美式 QWERTY ASCII：
+
+```c
+char ch;
+if (PS2TryReadChar(&ch)) {
+    VGAWrite(0, 0, ch);
 }
+ch = PS2ReadChar();             /* 阻塞等待 */
+if (PS2ShiftActive()) { /* ... */ }
+if (PS2CapsLockActive()) { /* ... */ }
 ```
 
-建议每个大程序一开始先写一次 `diag_write()`。如果 VGA 黑屏，七段管还能告诉你程序有没有进 `main()`。
+Caps Lock 只改变字母；Shift 与 Caps 对字母执行异或，Shift 对数字和标点选择上档字符。Enter 返回 `\r`，Backspace 返回 `\b`，Tab 返回 `\t`。当前 PS/2 为只接收接口，不控制键盘实体 Caps Lock 灯。不可转换的扩展键不会进入字符队列。
 
-## 5. SDK 函数
-
-头文件：
+## 7. UART、定时器和兼容接口
 
 ```c
-#include "board.h"
-#include "mini_libc.h"
+UARTWriteString("ready\n");
+UARTWriteChar('A');
+DelayMs(100);        /* 每毫秒 25000 个 25 MHz timer tick */
 ```
 
-常用外设函数：
+原接口 `led_write`、`diag_write`、`uart_putc`、`uart_puts`、`timer_read`、`delay_cycles`、`delay_ms`、`ps2_getchar` 和 `ps2_getchar_nonblock` 保留。`diag_write(value)` 现在等价于 `SEGWriteHex(value)`。
 
-```c
-void vga_clear(void);
-void vga_draw_frame(void);
-void vga_putc_xy(unsigned int x, unsigned int y, char ch);
-void vga_puts_xy(unsigned int x, unsigned int y, const char *text);
-char vga_getc_xy(unsigned int x, unsigned int y);
+## 8. ISA 检查
 
-uint32_t ps2_status(void);
-int ps2_getchar_nonblock(void);
-char ps2_getchar(void);
+后端直接解析 ELF32 节头，只遍历带 `SHF_EXECINSTR` 标志的节；每个节的地址和长度必须按 4 字节对齐，然后对原始字节逐个小端 32 位机器码解码。字符串、`.rodata` 和其他非可执行节不会被扫描。`objdump -d` 只用于在错误中补充助记符，即使 objdump 省略某一行，该机器码仍会被检查。
 
-void uart_putc(char ch);
-void uart_puts(const char *text);
-
-uint32_t timer_read(void);
-void delay_cycles(uint32_t cycles);
-void delay_ms(uint32_t ms);
-
-void led_write(uint8_t value);
-void diag_write(uint32_t value);
-
-int printf(const char *fmt, ...);
-```
-
-VGA 是 80x30 文本模式。SDK 已按当前 SoC 的 word-aligned MMIO 处理 VGA 地址，C 程序里不要再手写旧 demo 里的地址偏移。
-
-## 6. 输出文件
-
-一键流程完成后，重点文件是：
+发现不支持指令时，构建立即失败并打印地址、32 位原始机器码和 objdump 助记符，例如：
 
 ```text
-compiler\build\app.elf
-compiler\build\app.bin
-compiler\build\app.map
-compiler\build\app.dis
-compiler\build\app.size.txt
-compiler\build\app_nand_main.bin
-compiler\build\app_nand_main.txt
-NAND_writer.srcs\sources_1\new\payload_rom.v
-NAND_writer.srcs\sources_1\new\payload_meta.txt
+ISA 检查失败：程序包含当前 CPU 未完整实现的指令。
+  0x1c000120: 0x01800000  bstrins.w
 ```
 
-`app.dis` 用来看第一条指令和函数地址。正常情况下 `_start`/入口应在 `0x80000000` 附近。
+明确禁止 `bstrins.w/bstrpick.w`、rotate、LSX/LASX、CPU 未实现的访存指令以及其他白名单外指令。不要绕过检查直接更新 ROM；应改写产生该指令的 C 代码或调整编译选项。
 
-## 7. NAND Payload 格式
+## 9. 重新生成 NAND_writer bitstream
 
-`app_nand_main.bin` 不是 2112B/page 的 raw NAND dump，而是给当前 NAND_writer 使用的 2048B/page 主数据镜像。
-
-page 0 是 header：
+一键构建成功后，内部 ROM 生成器会完整复核 Boot v1 头、长度、固定地址、flags/reserved、头页/尾页 `0xff` 填充和 CRC，再先提交 metadata，最后原子替换：
 
 ```text
-word0: magic = 0x4e424f54
-word1: load address，默认 0x80000000
-word2: payload word count
-word3: entry address，默认 0x80000000
+NAND_writer.srcs/sources_1/new/payload_rom.v
+NAND_writer.srcs/sources_1/new/payload_meta.txt
 ```
 
-page 1 开始是程序二进制内容。每页 2048B，不足补 `0xff`。
-
-默认最大 64 页，总主数据 128KiB。page 0 被 header 占用，所以程序有效容量约 126KiB。超过容量时工具会报错，并且不会更新 `payload_rom.v`。
-
-## 8. 检查当前 payload
-
-可以在 PowerShell 里检查 header：
+在 `NAND_writer` 根目录打开已配置好 Vivado 命令行环境的 PowerShell。完整综合、布局布线、DRC、时序报告和 bitstream 使用仓库现有 watchdog 脚本：
 
 ```powershell
-$p='C:\Users\liuxx\Desktop\small_term\NAND_writer\compiler\build\app_nand_main.bin'
-$b=[System.IO.File]::ReadAllBytes($p)
-'magic=0x{0:x8} load=0x{1:x8} words={2} entry=0x{3:x8}' -f `
-  [BitConverter]::ToUInt32($b,0), `
-  [BitConverter]::ToUInt32($b,4), `
-  [BitConverter]::ToUInt32($b,8), `
-  [BitConverter]::ToUInt32($b,12)
+Set-Location C:\Users\liuxx\Desktop\small_term\NAND_writer
+powershell -ExecutionPolicy Bypass -File .\scripts\build_bitstream_watchdog.ps1
 ```
 
-正常 hello 示例应看到：
-
-```text
-magic=0x4e424f54
-load=0x80000000
-entry=0x80000000
-```
-
-`payload_meta.txt` 会记录 used pages。比如 `used_pages=3` 表示当前程序实际用了 3 个 NAND 主数据页。
-
-## 9. Full_pipeline_CPU 配置
-
-正常运行大程序时：
-
-```verilog
-// Full_pipeline_CPU.srcs/sources_1/new/stage_config.vh
-// `define BOARD_EXP0_SELFTEST
-`define BOARD_NAND_LOADER
-```
-
-不要启用旧的 `NAND_BOOT_TO_DDR` 直接 reset 到 DDR 方式。当前稳定方案是：
-
-```text
-CPU RESET_PC = 0x1c000000
-local ROM loader reads NAND
-loader copies app to DDR 0x80000000
-loader jumps to 0x80000000
-```
-
-如果你只想回到老的板级自测/VGA 自测：
-
-```verilog
-`define BOARD_EXP0_SELFTEST
-// `define BOARD_NAND_LOADER
-```
-
-## 10. 重新生成本地 loader ROM
-
-如果改了 `Full_pipeline_CPU\bootloader\nand_ddr_loader.S`，需要运行：
+也可在不需要 watchdog 时直接调用同一份 Tcl：
 
 ```powershell
-cd C:\Users\liuxx\Desktop\small_term
-py Full_pipeline_CPU\tools\generate_nand_loader_rom.py
+vivado -mode batch -source .\scripts\build_bitstream.tcl
 ```
 
-这个脚本会调用 WSL 里的 LoongArch gcc，并重写：
+脚本成功时输出 `NAND_WRITER_BITSTREAM_PASS`，并更新以下真实产物：
 
 ```text
-Full_pipeline_CPU\Full_pipeline_CPU.srcs\sources_1\new\nand_loader_rom.vh
+bitstream/NAND_writer.bit
+reports/nand_writer_utilization_routed.rpt
+reports/nand_writer_timing_summary_routed.rpt
+reports/nand_writer_drc_routed.rpt
 ```
 
-## 11. 上板流程
-
-推荐顺序：
-
-1. 用 GUI 选择 C 源文件，点击 `一键编译并更新 ROM`。
-2. 确认 `payload_meta.txt` 里的 `used_pages` 没超过 `burner_pages=64`。
-3. 用 NAND_writer 工程生成或使用最新的烧写器 bitstream，把 payload 写入 NAND。
-4. 用 Full_pipeline_CPU 工程生成 SoC bitstream，确保 `BOARD_NAND_LOADER` 已启用。
-5. 下载 SoC bitstream。
-6. 观察七段管、LED、VGA、UART。
-
-## 12. 诊断码
-
-七段管显示的是 `diag_value`。复位后默认通常是：
-
-```text
-55550000
-```
-
-loader 会写：
-
-```text
-b0070001  loader 开始运行
-b0070010  正在发 NAND reset
-b0070012  NAND reset 已完成
-b0070020  正在读 page 0 header
-b0070022  page 0 header 已读完
-b0070002  header 正确，准备复制 payload
-b0070005  payload 已复制，准备跳转 entry
-bad00001  page 0 magic 错
-bad00002  NAND 控制器报告 error
-```
-
-等待 NAND 时会显示 `b007xxxx` 形式的实时状态。低位含义：
-
-```text
-bit0     busy
-bit1     done
-bit3     error
-bit4     status valid
-bits12:8 NAND 控制器状态机 state
-bit13    外部 NAND_RDY
-```
-
-例如 `b0071511` 表示卡在 reset wait state `0x15`，busy=1，NAND_RDY=0。
-`b0073511` 表示同一个 state 里 NAND_RDY=1，正常应该很快跳走。
-
-C 程序进入 `main()` 后，建议立刻写一个自己的值，例如：
-
-```c
-diag_write(0x80000001);
-```
-
-这样能区分“loader 没跑”、“loader 跑完但没跳到 DDR”、“已经进 main 但 VGA 没显示”。
-
-## 13. 常见问题
-
-### GUI 里 `--opt` 报错
-
-命令行脚本支持 `--opt=-O0`。GUI 已经按这个形式传参。不要手动写成 `--opt -O0`。
-
-### WSL 或 gcc 找不到
-
-先在 PowerShell 检查：
+烧录前检查 `NAND_writer.bit` 时间戳属于本次构建、DRC 报告没有 Error，并在 timing summary 中确认 setup/hold 的 WNS/WHS 均非负。只做综合检查可运行：
 
 ```powershell
-wsl echo ok
+vivado -mode batch -source .\scripts\synth_check.tcl
 ```
 
-再在 WSL 检查：
-
-```sh
-which loongarch32r-linux-gnusf-gcc
-```
-
-你的当前工具链路径是：
-
-```text
-/mnt/c/Users/liuxx/Downloads/loongson-gnu-toolchain-8.3-x86_64-loongarch32r-linux-gnusf-v2.0/bin/loongarch32r-linux-gnusf-gcc
-```
-
-### 更新 ROM 后板上还是旧程序
-
-本工具只更新 `payload_rom.v`，不会生成 `.bit`。如果烧写器 bitstream 没重新使用新的 `payload_rom.v`，板上 NAND 仍会写入旧 payload。
-
-### VGA 黑屏
-
-先看七段管：
-
-- 停在 `55550000`：CPU 可能还没有执行到 loader 的第一条 diag。
-- 停在 `b0070001`：loader 启动后卡在 NAND reset/read。
-- 停在 `b0070002`：header 正确，但复制 payload 或 DDR 写路径有问题。
-- 停在 `b0070005`：已经准备跳到 DDR，重点看 DDR 取指/entry 程序。
-- 显示 `800000xx` 或你自己写的值：C 程序已经运行，问题再看 VGA/MMIO。
+随后用新的 `bitstream/NAND_writer.bit` 把镜像写入 NAND。更换 CPU 应用只需重新执行 `all` 并重建 NAND_writer 烧录 bitstream，不需要重综合目的板 SoC bitstream。

@@ -1,2 +1,2 @@
-text	   data	    bss	    dec	    hex	filename
-   2489	      0	      0	   2489	    9b9	/mnt/c/Users/liuxx/Desktop/small_term/NAND_writer/compiler/build/app.elf
+   text	   data	    bss	    dec	    hex	filename
+  15717	      0	   5113	  20830	   515e	/mnt/c/Users/liuxx/Desktop/small_term/NAND_writer/compiler/build/app.elf

@@ -2,10 +2,6 @@
     .globl _start
     .align 2
 
-#ifndef STACK_TOP
-#define STACK_TOP 0x81000000
-#endif
-
     .macro LI reg, val
         lu12i.w \reg, (((((\val) >> 12) & 0xfffff) ^ 0x80000) - 0x80000)
         .if ((\val) & 0xfff)
@@ -14,8 +10,7 @@
     .endm
 
 _start:
-    LI      $sp, STACK_TOP
-
+    LI      $sp, 0x1cfff000
     la.local $r12, __bss_start
     la.local $r13, __bss_end
 1:

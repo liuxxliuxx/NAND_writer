@@ -1,130 +1,355 @@
 
 Discarded input sections
 
- .text          0x0000000000000000        0x0 /tmp/cc14WowT.o
- .data          0x0000000000000000        0x0 /tmp/cc14WowT.o
- .bss           0x0000000000000000        0x0 /tmp/cc14WowT.o
- .text          0x0000000000000000        0x0 /tmp/ccG2R3af.o
- .data          0x0000000000000000        0x0 /tmp/ccG2R3af.o
- .bss           0x0000000000000000        0x0 /tmp/ccG2R3af.o
- .text.vga_draw_frame
-                0x0000000000000000       0x38 /tmp/ccG2R3af.o
+ .text          0x0000000000000000        0x0 /tmp/ccGeOLeN.o
+ .data          0x0000000000000000        0x0 /tmp/ccGeOLeN.o
+ .bss           0x0000000000000000        0x0 /tmp/ccGeOLeN.o
+ .text          0x0000000000000000        0x0 /tmp/ccgz3lV7.o
+ .data          0x0000000000000000        0x0 /tmp/ccgz3lV7.o
+ .bss           0x0000000000000000        0x0 /tmp/ccgz3lV7.o
+ .text.SEGWriteChar
+                0x0000000000000000       0xfc /tmp/ccgz3lV7.o
+ .text.SEGClear
+                0x0000000000000000       0x68 /tmp/ccgz3lV7.o
+ .text.VGAWriteString
+                0x0000000000000000       0xa0 /tmp/ccgz3lV7.o
+ .text.PS2ReadChar
+                0x0000000000000000       0x40 /tmp/ccgz3lV7.o
+ .text.PS2ShiftActive
+                0x0000000000000000       0x54 /tmp/ccgz3lV7.o
+ .text.PS2CapsLockActive
+                0x0000000000000000       0x40 /tmp/ccgz3lV7.o
+ .text.led_write
+                0x0000000000000000       0x38 /tmp/ccgz3lV7.o
+ .text.diag_write
+                0x0000000000000000       0x30 /tmp/ccgz3lV7.o
+ .text.vga_clear
+                0x0000000000000000       0x28 /tmp/ccgz3lV7.o
+ .text.vga_putc_xy
+                0x0000000000000000       0x70 /tmp/ccgz3lV7.o
+ .text.vga_puts_xy
+                0x0000000000000000       0x68 /tmp/ccgz3lV7.o
  .text.vga_getc_xy
-                0x0000000000000000       0x74 /tmp/ccG2R3af.o
+                0x0000000000000000       0x74 /tmp/ccgz3lV7.o
+ .text.vga_draw_frame
+                0x0000000000000000       0xfc /tmp/ccgz3lV7.o
  .text.ps2_status
-                0x0000000000000000       0x30 /tmp/ccG2R3af.o
+                0x0000000000000000       0x2c /tmp/ccgz3lV7.o
  .text.ps2_getchar_nonblock
-                0x0000000000000000       0x50 /tmp/ccG2R3af.o
+                0x0000000000000000       0x54 /tmp/ccgz3lV7.o
  .text.ps2_getchar
-                0x0000000000000000       0x48 /tmp/ccG2R3af.o
- .comment       0x0000000000000000       0x3b /tmp/ccG2R3af.o
+                0x0000000000000000       0x2c /tmp/ccgz3lV7.o
+ .text.uart_putc
+                0x0000000000000000       0x38 /tmp/ccgz3lV7.o
+ .text.uart_puts
+                0x0000000000000000       0x30 /tmp/ccgz3lV7.o
+ .text.timer_read
+                0x0000000000000000       0x2c /tmp/ccgz3lV7.o
+ .text.delay_cycles
+                0x0000000000000000       0x30 /tmp/ccgz3lV7.o
+ .text.delay_ms
+                0x0000000000000000       0x30 /tmp/ccgz3lV7.o
+ .comment       0x0000000000000000       0x3b /tmp/ccgz3lV7.o
  .note.GNU-stack
-                0x0000000000000000        0x0 /tmp/ccG2R3af.o
- .text          0x0000000000000000        0x0 /tmp/ccMfIN9B.o
- .data          0x0000000000000000        0x0 /tmp/ccMfIN9B.o
- .bss           0x0000000000000000        0x0 /tmp/ccMfIN9B.o
- .text.memcpy   0x0000000000000000       0x70 /tmp/ccMfIN9B.o
- .text.memset   0x0000000000000000       0x6c /tmp/ccMfIN9B.o
- .text.strlen   0x0000000000000000       0x50 /tmp/ccMfIN9B.o
- .text.strcmp   0x0000000000000000       0x98 /tmp/ccMfIN9B.o
- .text.putchar  0x0000000000000000       0x48 /tmp/ccMfIN9B.o
- .text.puts     0x0000000000000000       0x3c /tmp/ccMfIN9B.o
- .comment       0x0000000000000000       0x3b /tmp/ccMfIN9B.o
+                0x0000000000000000        0x0 /tmp/ccgz3lV7.o
+ .text          0x0000000000000000        0x0 /tmp/ccwSxDLt.o
+ .data          0x0000000000000000        0x0 /tmp/ccwSxDLt.o
+ .bss           0x0000000000000000        0x0 /tmp/ccwSxDLt.o
+ .text.memcpy   0x0000000000000000       0x70 /tmp/ccwSxDLt.o
+ .text.memset   0x0000000000000000       0x6c /tmp/ccwSxDLt.o
+ .text.strlen   0x0000000000000000       0x50 /tmp/ccwSxDLt.o
+ .text.strcmp   0x0000000000000000       0x98 /tmp/ccwSxDLt.o
+ .text.putchar  0x0000000000000000       0x48 /tmp/ccwSxDLt.o
+ .text.puts     0x0000000000000000       0x3c /tmp/ccwSxDLt.o
+ .text.print_unsigned
+                0x0000000000000000      0x164 /tmp/ccwSxDLt.o
+ .text.print_signed
+                0x0000000000000000       0x70 /tmp/ccwSxDLt.o
+ .rodata        0x0000000000000000        0x7 /tmp/ccwSxDLt.o
+ .text.printf   0x0000000000000000      0x294 /tmp/ccwSxDLt.o
+ .comment       0x0000000000000000       0x3b /tmp/ccwSxDLt.o
  .note.GNU-stack
-                0x0000000000000000        0x0 /tmp/ccMfIN9B.o
- .text          0x0000000000000000        0x0 /tmp/ccIWK8o0.o
- .data          0x0000000000000000        0x0 /tmp/ccIWK8o0.o
- .bss           0x0000000000000000        0x0 /tmp/ccIWK8o0.o
- .comment       0x0000000000000000       0x3b /tmp/ccIWK8o0.o
+                0x0000000000000000        0x0 /tmp/ccwSxDLt.o
+ .text          0x0000000000000000        0x0 /tmp/ccGmwftQ.o
+ .data          0x0000000000000000        0x0 /tmp/ccGmwftQ.o
+ .bss           0x0000000000000000        0x0 /tmp/ccGmwftQ.o
+ .comment       0x0000000000000000       0x3b /tmp/ccGmwftQ.o
  .note.GNU-stack
-                0x0000000000000000        0x0 /tmp/ccIWK8o0.o
+                0x0000000000000000        0x0 /tmp/ccGmwftQ.o
 
 Memory Configuration
 
 Name             Origin             Length             Attributes
-DDR              0x0000000080000000 0x0000000001000000 xrw
+DDR              0x000000001c000000 0x0000000001000000 xrw
 *default*        0x0000000000000000 0xffffffffffffffff
 
 Linker script and memory map
 
-LOAD /tmp/cc14WowT.o
-LOAD /tmp/ccG2R3af.o
-LOAD /tmp/ccMfIN9B.o
-LOAD /tmp/ccIWK8o0.o
+LOAD /tmp/ccGeOLeN.o
+LOAD /tmp/ccgz3lV7.o
+LOAD /tmp/ccwSxDLt.o
+LOAD /tmp/ccGmwftQ.o
 LOAD /mnt/c/Users/liuxx/Downloads/loongson-gnu-toolchain-8.3-x86_64-loongarch32r-linux-gnusf-v2.0/bin/../lib/gcc/loongarch32r-linux-gnusf/8.3.0/libgcc.a
-                0x0000000080000000                . = ORIGIN (DDR)
+                0x000000001c000000                . = ORIGIN (DDR)
 
-.text           0x0000000080000000      0x94c
+.text           0x000000001c000000     0x36fc
  *(.text.start)
- .text.start    0x0000000080000000       0x2c /tmp/cc14WowT.o
-                0x0000000080000000                _start
+ .text.start    0x000000001c000000       0x2c /tmp/ccGeOLeN.o
+                0x000000001c000000                _start
  *(.text .text.*)
  .text.mmio_write32
-                0x000000008000002c       0x30 /tmp/ccG2R3af.o
+                0x000000001c00002c       0x30 /tmp/ccgz3lV7.o
  .text.mmio_read32
-                0x000000008000005c       0x28 /tmp/ccG2R3af.o
+                0x000000001c00005c       0x28 /tmp/ccgz3lV7.o
  .text.vga_addr
-                0x0000000080000084       0x44 /tmp/ccG2R3af.o
+                0x000000001c000084       0x44 /tmp/ccgz3lV7.o
  .text.vga_wait_idle
-                0x00000000800000c8       0x40 /tmp/ccG2R3af.o
- .text.vga_clear
-                0x0000000080000108       0x38 /tmp/ccG2R3af.o
-                0x0000000080000108                vga_clear
- .text.vga_putc_xy
-                0x0000000080000140       0x70 /tmp/ccG2R3af.o
-                0x0000000080000140                vga_putc_xy
- .text.vga_puts_xy
-                0x00000000800001b0       0x7c /tmp/ccG2R3af.o
-                0x00000000800001b0                vga_puts_xy
- .text.uart_putc
-                0x000000008000022c       0x54 /tmp/ccG2R3af.o
-                0x000000008000022c                uart_putc
- .text.uart_puts
-                0x0000000080000280       0x6c /tmp/ccG2R3af.o
-                0x0000000080000280                uart_puts
- .text.timer_read
-                0x00000000800002ec       0x30 /tmp/ccG2R3af.o
-                0x00000000800002ec                timer_read
- .text.delay_cycles
-                0x000000008000031c       0x4c /tmp/ccG2R3af.o
-                0x000000008000031c                delay_cycles
- .text.delay_ms
-                0x0000000080000368       0x4c /tmp/ccG2R3af.o
-                0x0000000080000368                delay_ms
- .text.led_write
-                0x00000000800003b4       0x3c /tmp/ccG2R3af.o
-                0x00000000800003b4                led_write
- .text.diag_write
-                0x00000000800003f0       0x38 /tmp/ccG2R3af.o
-                0x00000000800003f0                diag_write
- .text.print_unsigned
-                0x0000000080000428      0x164 /tmp/ccMfIN9B.o
- .text.print_signed
-                0x000000008000058c       0x70 /tmp/ccMfIN9B.o
- .text.printf   0x00000000800005fc      0x294 /tmp/ccMfIN9B.o
-                0x00000000800005fc                printf
- .text.main     0x0000000080000890       0xbc /tmp/ccIWK8o0.o
-                0x0000000080000890                main
+                0x000000001c0000c8       0x40 /tmp/ccgz3lV7.o
+ .text.LEDWrite
+                0x000000001c000108       0x3c /tmp/ccgz3lV7.o
+                0x000000001c000108                LEDWrite
+ .text.LEDClear
+                0x000000001c000144       0x2c /tmp/ccgz3lV7.o
+                0x000000001c000144                LEDClear
+ .text.segment_encode
+                0x000000001c000170      0x12c /tmp/ccgz3lV7.o
+ .text.segment_commit
+                0x000000001c00029c       0x68 /tmp/ccgz3lV7.o
+ .text.SEGWriteHex
+                0x000000001c000304      0x10c /tmp/ccgz3lV7.o
+                0x000000001c000304                SEGWriteHex
+ .text.SEGWriteText
+                0x000000001c000410      0x114 /tmp/ccgz3lV7.o
+                0x000000001c000410                SEGWriteText
+ .text.VGAClear
+                0x000000001c000524       0x38 /tmp/ccgz3lV7.o
+                0x000000001c000524                VGAClear
+ .text.VGAInit  0x000000001c00055c       0x28 /tmp/ccgz3lV7.o
+                0x000000001c00055c                VGAInit
+ .text.VGAWrite
+                0x000000001c000584       0x84 /tmp/ccgz3lV7.o
+                0x000000001c000584                VGAWrite
+ .text.PS2Status
+                0x000000001c000608       0x30 /tmp/ccgz3lV7.o
+                0x000000001c000608                PS2Status
+ .text.PS2ClearErrors
+                0x000000001c000638       0x34 /tmp/ccgz3lV7.o
+                0x000000001c000638                PS2ClearErrors
+ .text.ps2_letter
+                0x000000001c00066c      0x120 /tmp/ccgz3lV7.o
+ .text.ps2_symbol
+                0x000000001c00078c      0x26c /tmp/ccgz3lV7.o
+ .text.ps2_queue
+                0x000000001c0009f8       0x94 /tmp/ccgz3lV7.o
+ .text.ps2_translate_make
+                0x000000001c000a8c       0xfc /tmp/ccgz3lV7.o
+ .text.ps2_process
+                0x000000001c000b88      0x200 /tmp/ccgz3lV7.o
+ .text.ps2_pump
+                0x000000001c000d88       0x70 /tmp/ccgz3lV7.o
+ .text.PS2TryReadChar
+                0x000000001c000df8       0xcc /tmp/ccgz3lV7.o
+                0x000000001c000df8                PS2TryReadChar
+ .text.UARTWriteChar
+                0x000000001c000ec4       0x54 /tmp/ccgz3lV7.o
+                0x000000001c000ec4                UARTWriteChar
+ .text.UARTWriteString
+                0x000000001c000f18       0x70 /tmp/ccgz3lV7.o
+                0x000000001c000f18                UARTWriteString
+ .text.TimerRead
+                0x000000001c000f88       0x30 /tmp/ccgz3lV7.o
+                0x000000001c000f88                TimerRead
+ .text.DelayCycles
+                0x000000001c000fb8       0x4c /tmp/ccgz3lV7.o
+                0x000000001c000fb8                DelayCycles
+ .text.DelayMs  0x000000001c001004       0x48 /tmp/ccgz3lV7.o
+                0x000000001c001004                DelayMs
+ .text.memory_clear
+                0x000000001c00104c       0x54 /tmp/ccGmwftQ.o
+ .text.screen_cache_reset
+                0x000000001c0010a0       0x84 /tmp/ccGmwftQ.o
+ .text.back_clear
+                0x000000001c001124       0x84 /tmp/ccGmwftQ.o
+ .text.put_char
+                0x000000001c0011a8       0x80 /tmp/ccGmwftQ.o
+ .text.put_text
+                0x000000001c001228       0x70 /tmp/ccGmwftQ.o
+ .text.draw_hline
+                0x000000001c001298       0x78 /tmp/ccGmwftQ.o
+ .text.draw_box
+                0x000000001c001310      0x194 /tmp/ccGmwftQ.o
+ .text.screen_flush
+                0x000000001c0014a4      0x154 /tmp/ccGmwftQ.o
+ .text.u32_to_dec
+                0x000000001c0015f8      0x130 /tmp/ccGmwftQ.o
+ .text.rng_next
+                0x000000001c001728       0x58 /tmp/ccGmwftQ.o
+ .text.refill_bag
+                0x000000001c001780      0x114 /tmp/ccGmwftQ.o
+ .text.take_piece
+                0x000000001c001894       0x7c /tmp/ccGmwftQ.o
+ .text.shape_has
+                0x000000001c001910       0xb0 /tmp/ccGmwftQ.o
+ .text.piece_fits
+                0x000000001c0019c0      0x12c /tmp/ccGmwftQ.o
+ .text.spawn_piece
+                0x000000001c001aec       0x7c /tmp/ccGmwftQ.o
+ .text.rotate_piece
+                0x000000001c001b68      0x154 /tmp/ccGmwftQ.o
+ .text.lock_piece
+                0x000000001c001cbc      0x13c /tmp/ccGmwftQ.o
+ .text.clear_full_lines
+                0x000000001c001df8      0x17c /tmp/ccGmwftQ.o
+ .text.add_line_score
+                0x000000001c001f74      0x110 /tmp/ccGmwftQ.o
+ .text.crossed_failure_line
+                0x000000001c002084       0x90 /tmp/ccGmwftQ.o
+ .text.danger_is_near
+                0x000000001c002114       0xac /tmp/ccGmwftQ.o
+ .text.draw_cell
+                0x000000001c0021c0       0x8c /tmp/ccGmwftQ.o
+ .text.draw_preview_piece
+                0x000000001c00224c       0xf0 /tmp/ccGmwftQ.o
+ .text.draw_game
+                0x000000001c00233c      0x654 /tmp/ccGmwftQ.o
+ .text.font_rows
+                0x000000001c002990       0xb4 /tmp/ccGmwftQ.o
+ .text.big_text_width
+                0x000000001c002a44       0x78 /tmp/ccGmwftQ.o
+ .text.draw_big_text_centered
+                0x000000001c002abc      0x1d4 /tmp/ccGmwftQ.o
+ .text.draw_start_screen
+                0x000000001c002c90      0x230 /tmp/ccGmwftQ.o
+ .text.wait_for_space_start
+                0x000000001c002ec0       0x88 /tmp/ccGmwftQ.o
+ .text.draw_game_over
+                0x000000001c002f48       0xf0 /tmp/ccGmwftQ.o
+ .text.new_game
+                0x000000001c003038       0xa0 /tmp/ccGmwftQ.o
+ .text.process_keyboard
+                0x000000001c0030d8      0x398 /tmp/ccGmwftQ.o
+ .text.run_game
+                0x000000001c003470      0x1f8 /tmp/ccGmwftQ.o
+ .text.main     0x000000001c003668       0x94 /tmp/ccGmwftQ.o
+                0x000000001c003668                main
 
-.rodata         0x000000008000094c       0x6d
+.rodata         0x000000001c0036fc      0x669
  *(.rodata .rodata.*)
- .rodata        0x000000008000094c        0x7 /tmp/ccMfIN9B.o
- *fill*         0x0000000080000953        0x1 
- .rodata        0x0000000080000954       0x65 /tmp/ccIWK8o0.o
+ .rodata.segment_encode
+                0x000000001c0036fc       0xa4 /tmp/ccgz3lV7.o
+ .rodata.ps2_letter
+                0x000000001c0037a0       0xe4 /tmp/ccgz3lV7.o
+ .rodata.ps2_symbol
+                0x000000001c003884      0x168 /tmp/ccgz3lV7.o
+ .rodata.hex.1208
+                0x000000001c0039ec       0x11 /tmp/ccgz3lV7.o
+ *fill*         0x000000001c0039fd        0x3 
+ .rodata.g_shapes
+                0x000000001c003a00       0x38 /tmp/ccGmwftQ.o
+ .rodata.g_piece_name
+                0x000000001c003a38        0x7 /tmp/ccGmwftQ.o
+ *fill*         0x000000001c003a3f        0x1 
+ .rodata        0x000000001c003a40      0x265 /tmp/ccGmwftQ.o
+ *fill*         0x000000001c003ca5        0x3 
+ .rodata.font_rows
+                0x000000001c003ca8       0x50 /tmp/ccGmwftQ.o
+ .rodata.kicks.1298
+                0x000000001c003cf8       0x14 /tmp/ccGmwftQ.o
+ .rodata.base_score.1344
+                0x000000001c003d0c       0x14 /tmp/ccGmwftQ.o
+ .rodata.P.1431
+                0x000000001c003d20        0x5 /tmp/ccGmwftQ.o
+ *fill*         0x000000001c003d25        0x3 
+ .rodata.R.1432
+                0x000000001c003d28        0x5 /tmp/ccGmwftQ.o
+ *fill*         0x000000001c003d2d        0x3 
+ .rodata.E.1433
+                0x000000001c003d30        0x5 /tmp/ccGmwftQ.o
+ *fill*         0x000000001c003d35        0x3 
+ .rodata.S.1434
+                0x000000001c003d38        0x5 /tmp/ccGmwftQ.o
+ *fill*         0x000000001c003d3d        0x3 
+ .rodata.A.1435
+                0x000000001c003d40        0x5 /tmp/ccGmwftQ.o
+ *fill*         0x000000001c003d45        0x3 
+ .rodata.C.1436
+                0x000000001c003d48        0x5 /tmp/ccGmwftQ.o
+ *fill*         0x000000001c003d4d        0x3 
+ .rodata.T.1437
+                0x000000001c003d50        0x5 /tmp/ccGmwftQ.o
+ *fill*         0x000000001c003d55        0x3 
+ .rodata.O.1438
+                0x000000001c003d58        0x5 /tmp/ccGmwftQ.o
+ *fill*         0x000000001c003d5d        0x3 
+ .rodata.blank.1439
+                0x000000001c003d60        0x5 /tmp/ccGmwftQ.o
+
+.rela.dyn       0x000000001c003d68        0x0
+ .rela.rodata.segment_encode
+                0x000000001c003d68        0x0 /tmp/ccGeOLeN.o
+ .rela.rodata.ps2_letter
+                0x000000001c003d68        0x0 /tmp/ccGeOLeN.o
+ .rela.rodata.ps2_symbol
+                0x000000001c003d68        0x0 /tmp/ccGeOLeN.o
+ .rela.rodata.font_rows
+                0x000000001c003d68        0x0 /tmp/ccGeOLeN.o
 
 .data
  *(.data .data.*)
  *(.sdata .sdata.*)
-                0x00000000800009bc                . = ALIGN (0x4)
-                0x00000000800009bc                __bss_start = .
+                0x000000001c003d68                . = ALIGN (0x4)
+                0x000000001c003d68                __bss_start = .
 
-.bss
+.bss            0x000000001c003d68     0x13f9
  *(.bss .bss.*)
+ .bss.segment_words
+                0x000000001c003d68        0x8 /tmp/ccgz3lV7.o
+ .bss.ps2_break
+                0x000000001c003d70        0x1 /tmp/ccgz3lV7.o
+ .bss.ps2_extended
+                0x000000001c003d71        0x1 /tmp/ccgz3lV7.o
+ .bss.ps2_left_shift
+                0x000000001c003d72        0x1 /tmp/ccgz3lV7.o
+ .bss.ps2_right_shift
+                0x000000001c003d73        0x1 /tmp/ccgz3lV7.o
+ .bss.ps2_caps_lock
+                0x000000001c003d74        0x1 /tmp/ccgz3lV7.o
+ *fill*         0x000000001c003d75        0x3 
+ .bss.ps2_chars
+                0x000000001c003d78       0x10 /tmp/ccgz3lV7.o
+ .bss.ps2_q_read
+                0x000000001c003d88        0x1 /tmp/ccgz3lV7.o
+ .bss.ps2_q_write
+                0x000000001c003d89        0x1 /tmp/ccgz3lV7.o
+ *fill*         0x000000001c003d8a        0x2 
+ .bss.g_board   0x000000001c003d8c       0xf0 /tmp/ccGmwftQ.o
+ .bss.g_front   0x000000001c003e7c      0x960 /tmp/ccGmwftQ.o
+ .bss.g_back    0x000000001c0047dc      0x960 /tmp/ccGmwftQ.o
+ .bss.g_rng_state
+                0x000000001c00513c        0x4 /tmp/ccGmwftQ.o
+ .bss.g_bag     0x000000001c005140        0x7 /tmp/ccGmwftQ.o
+ .bss.g_bag_pos
+                0x000000001c005147        0x1 /tmp/ccGmwftQ.o
+ .bss.g_piece   0x000000001c005148        0x1 /tmp/ccGmwftQ.o
+ .bss.g_next_piece
+                0x000000001c005149        0x1 /tmp/ccGmwftQ.o
+ .bss.g_rotation
+                0x000000001c00514a        0x1 /tmp/ccGmwftQ.o
+ *fill*         0x000000001c00514b        0x1 
+ .bss.g_piece_x
+                0x000000001c00514c        0x4 /tmp/ccGmwftQ.o
+ .bss.g_piece_y
+                0x000000001c005150        0x4 /tmp/ccGmwftQ.o
+ .bss.g_score   0x000000001c005154        0x4 /tmp/ccGmwftQ.o
+ .bss.g_lines   0x000000001c005158        0x4 /tmp/ccGmwftQ.o
+ .bss.g_level   0x000000001c00515c        0x4 /tmp/ccGmwftQ.o
+ .bss.g_paused  0x000000001c005160        0x1 /tmp/ccGmwftQ.o
  *(.sbss .sbss.*)
  *(COMMON)
-                0x00000000800009bc                . = ALIGN (0x4)
-                0x00000000800009bc                __bss_end = .
-                [!provide]                        PROVIDE (__stack_top = 0x81000000)
+                0x000000001c005164                . = ALIGN (0x4)
+                0x000000001c005164                __bss_end = .
+                0x0000000000000001                ASSERT ((__bss_end <= 0x1cfff000), application overlaps the stack)
+                [!provide]                        PROVIDE (__stack_top = 0x1cfff000)
 
 /DISCARD/
  *(.comment)

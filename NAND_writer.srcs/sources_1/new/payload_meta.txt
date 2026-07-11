@@ -1,6 +1,6 @@
 source=C:\Users\liuxx\Desktop\small_term\NAND_writer\compiler\build\app_nand_main.bin
-input_bytes=6144
+input_bytes=18432
 page_bytes=2048
-used_pages=3
+used_pages=9
 burner_pages=64
-padded_bytes=124928
+padded_bytes=112640
