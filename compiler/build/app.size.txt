@@ -1,2 +1,5 @@
+wsl: �hKm0R localhost �NtM�n�FO*g\��P0R WSL0NAT !j_N�v WSL 
+N/ec localhost �Nt0
+
    text	   data	    bss	    dec	    hex	filename
-  15717	      0	   5113	  20830	   515e	/mnt/c/Users/liuxx/Desktop/small_term/NAND_writer/compiler/build/app.elf
+  27068	     28	  13000	  40096	   9ca0	/mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/app.elf

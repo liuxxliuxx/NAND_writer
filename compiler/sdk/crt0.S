@@ -19,6 +19,7 @@ _start:
     addi.w  $r12, $r12, 4
     b       1b
 2:
+    bl      __libc_init_array
     bl      main
 3:
     b       3b

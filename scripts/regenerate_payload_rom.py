@@ -19,6 +19,23 @@ ADDR_BITS = 17
 USED_PAGES_BITS = 7
 
 
+def _safe_print(text: str) -> None:
+    """Report a successful commit without turning a closed pipe into failure."""
+    try:
+        sys.stdout.write(text + "\n")
+        sys.stdout.flush()
+    except (BrokenPipeError, OSError):
+        try:
+            stdout_fd = sys.stdout.fileno()
+            null_fd = os.open(os.devnull, os.O_WRONLY)
+        except (AttributeError, OSError, ValueError):
+            return
+        try:
+            os.dup2(null_fd, stdout_fd)
+        finally:
+            os.close(null_fd)
+
+
 def _stage_text(path: Path, content: str) -> Path:
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, temporary = tempfile.mkstemp(prefix=path.name + ".", suffix=".tmp", dir=path.parent)
@@ -143,11 +160,11 @@ def regenerate_verified_payload(
             except OSError:
                 pass
 
-    print(
+    _safe_print(
         f"wrote {dst} ({len(data)} image bytes, {info['payload_bytes']} payload bytes, "
         f"{info['pages']} used pages, {max_pages} burner pages)"
     )
-    print(f"wrote {meta}")
+    _safe_print(f"wrote {meta}")
     return dst, meta
 
 

@@ -1,12 +1,12 @@
-source=C:\Users\liuxx\Desktop\small_term\NAND_writer\compiler\build\app.bin
-output=C:\Users\liuxx\Desktop\small_term\NAND_writer\compiler\build\app_nand_main.bin
+source=C:\Users\liuxx\AppData\Local\Temp\nand-app-build-jkgsi2eg\app.bin
+output=C:\Users\liuxx\AppData\Local\Temp\nand-app-build-jkgsi2eg\app_nand_main.bin
 format=nand-boot-v1
 magic=0x4e424f54
 version=1
-payload_bytes=15717
-pages=9
+payload_bytes=36436
+pages=19
 max_pages=64
 load_address=0x1c000000
 entry_address=0x1c000000
-crc32=0x093aac87
+crc32=0x5e122481
 flags=0x00000000

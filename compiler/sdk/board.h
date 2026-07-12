@@ -3,6 +3,10 @@
 
 #include <stdint.h>
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 #define PS2_BASE     0x1fe00000u
 #define VGA_BASE     0x1fe10000u
 #define TIMER_BASE   0x1fe20000u
@@ -75,6 +79,10 @@ void delay_ms(uint32_t ms);
 
 #ifdef BOARD_HOST_TEST
 char BoardTestPS2Translate(uint8_t code, int extended, int shift, int caps);
+#endif
+
+#ifdef __cplusplus
+}
 #endif
 
 #endif

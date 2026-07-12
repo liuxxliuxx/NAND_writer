@@ -1,6 +1,11 @@
 source=C:\Users\liuxx\Desktop\small_term\NAND_writer\compiler\build\app_nand_main.bin
-input_bytes=18432
+format=nand-boot-v1
+input_bytes=38912
+payload_bytes=36436
+crc32=0x5e122481
+load_address=0x1c000000
+entry_address=0x1c000000
 page_bytes=2048
-used_pages=9
+used_pages=19
 burner_pages=64
-padded_bytes=112640
+padded_bytes=92160

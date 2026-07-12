@@ -1,81 +1,144 @@
 
 Discarded input sections
 
- .text          0x0000000000000000        0x0 /tmp/ccGeOLeN.o
- .data          0x0000000000000000        0x0 /tmp/ccGeOLeN.o
- .bss           0x0000000000000000        0x0 /tmp/ccGeOLeN.o
- .text          0x0000000000000000        0x0 /tmp/ccgz3lV7.o
- .data          0x0000000000000000        0x0 /tmp/ccgz3lV7.o
- .bss           0x0000000000000000        0x0 /tmp/ccgz3lV7.o
+ .text          0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .data          0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .bss           0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .text          0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .data          0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .bss           0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.SEGWriteChar
-                0x0000000000000000       0xfc /tmp/ccgz3lV7.o
- .text.SEGClear
-                0x0000000000000000       0x68 /tmp/ccgz3lV7.o
+                0x0000000000000000       0xd0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .text.VGAClear
+                0x0000000000000000        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.VGAWriteString
-                0x0000000000000000       0xa0 /tmp/ccgz3lV7.o
+                0x0000000000000000       0x6c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .text.PS2Status
+                0x0000000000000000        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .text.PS2ClearErrors
+                0x0000000000000000       0x14 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.PS2ReadChar
-                0x0000000000000000       0x40 /tmp/ccgz3lV7.o
+                0x0000000000000000       0x24 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.PS2ShiftActive
-                0x0000000000000000       0x54 /tmp/ccgz3lV7.o
+                0x0000000000000000       0x40 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.PS2CapsLockActive
-                0x0000000000000000       0x40 /tmp/ccgz3lV7.o
+                0x0000000000000000       0x28 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .text.DelayCycles
+                0x0000000000000000       0x1c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.led_write
-                0x0000000000000000       0x38 /tmp/ccgz3lV7.o
+                0x0000000000000000        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.diag_write
-                0x0000000000000000       0x30 /tmp/ccgz3lV7.o
+                0x0000000000000000        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.vga_clear
-                0x0000000000000000       0x28 /tmp/ccgz3lV7.o
+                0x0000000000000000        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.vga_putc_xy
-                0x0000000000000000       0x70 /tmp/ccgz3lV7.o
+                0x0000000000000000       0x30 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.vga_puts_xy
-                0x0000000000000000       0x68 /tmp/ccgz3lV7.o
+                0x0000000000000000       0x78 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.vga_getc_xy
-                0x0000000000000000       0x74 /tmp/ccgz3lV7.o
+                0x0000000000000000       0x54 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.vga_draw_frame
-                0x0000000000000000       0xfc /tmp/ccgz3lV7.o
+                0x0000000000000000       0x74 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.ps2_status
-                0x0000000000000000       0x2c /tmp/ccgz3lV7.o
+                0x0000000000000000        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.ps2_getchar_nonblock
-                0x0000000000000000       0x54 /tmp/ccgz3lV7.o
+                0x0000000000000000       0x2c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.ps2_getchar
-                0x0000000000000000       0x2c /tmp/ccgz3lV7.o
+                0x0000000000000000        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.uart_putc
-                0x0000000000000000       0x38 /tmp/ccgz3lV7.o
+                0x0000000000000000        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.uart_puts
-                0x0000000000000000       0x30 /tmp/ccgz3lV7.o
+                0x0000000000000000        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.timer_read
-                0x0000000000000000       0x2c /tmp/ccgz3lV7.o
+                0x0000000000000000        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.delay_cycles
-                0x0000000000000000       0x30 /tmp/ccgz3lV7.o
+                0x0000000000000000       0x1c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .text.delay_ms
-                0x0000000000000000       0x30 /tmp/ccgz3lV7.o
- .comment       0x0000000000000000       0x3b /tmp/ccgz3lV7.o
+                0x0000000000000000        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .comment       0x0000000000000000       0x3b /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
  .note.GNU-stack
-                0x0000000000000000        0x0 /tmp/ccgz3lV7.o
- .text          0x0000000000000000        0x0 /tmp/ccwSxDLt.o
- .data          0x0000000000000000        0x0 /tmp/ccwSxDLt.o
- .bss           0x0000000000000000        0x0 /tmp/ccwSxDLt.o
- .text.memcpy   0x0000000000000000       0x70 /tmp/ccwSxDLt.o
- .text.memset   0x0000000000000000       0x6c /tmp/ccwSxDLt.o
- .text.strlen   0x0000000000000000       0x50 /tmp/ccwSxDLt.o
- .text.strcmp   0x0000000000000000       0x98 /tmp/ccwSxDLt.o
- .text.putchar  0x0000000000000000       0x48 /tmp/ccwSxDLt.o
- .text.puts     0x0000000000000000       0x3c /tmp/ccwSxDLt.o
+                0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .text          0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .data          0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .bss           0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
  .text.print_unsigned
-                0x0000000000000000      0x164 /tmp/ccwSxDLt.o
- .text.print_signed
-                0x0000000000000000       0x70 /tmp/ccwSxDLt.o
- .rodata        0x0000000000000000        0x7 /tmp/ccwSxDLt.o
- .text.printf   0x0000000000000000      0x294 /tmp/ccwSxDLt.o
- .comment       0x0000000000000000       0x3b /tmp/ccwSxDLt.o
+                0x0000000000000000       0xe4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .text.memcpy   0x0000000000000000       0x24 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .text.memset   0x0000000000000000       0x2c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .text.strlen   0x0000000000000000       0x28 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .text.strcmp   0x0000000000000000       0x60 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .text.putchar  0x0000000000000000       0x24 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .text.puts     0x0000000000000000       0x24 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .rodata.printf.str1.4
+                0x0000000000000000        0x7 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .text.printf   0x0000000000000000      0x230 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .debug_info    0x0000000000000000      0x556 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .debug_abbrev  0x0000000000000000      0x1b0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .debug_loc     0x0000000000000000      0x573 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .debug_aranges
+                0x0000000000000000       0x58 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .debug_ranges  0x0000000000000000       0xc8 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .debug_line    0x0000000000000000      0x416 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .debug_str     0x0000000000000000      0x2c9 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .comment       0x0000000000000000       0x3b /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
  .note.GNU-stack
-                0x0000000000000000        0x0 /tmp/ccwSxDLt.o
- .text          0x0000000000000000        0x0 /tmp/ccGmwftQ.o
- .data          0x0000000000000000        0x0 /tmp/ccGmwftQ.o
- .bss           0x0000000000000000        0x0 /tmp/ccGmwftQ.o
- .comment       0x0000000000000000       0x3b /tmp/ccGmwftQ.o
+                0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .debug_frame   0x0000000000000000      0x10c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+ .text          0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .data          0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .bss           0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .text.atexit   0x0000000000000000        0x8 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .text.__cxa_atexit
+                0x0000000000000000        0x8 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .text.__cxa_pure_virtual
+                0x0000000000000000        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .bss.__dso_handle
+                0x0000000000000000        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .comment       0x0000000000000000       0x3b /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
  .note.GNU-stack
-                0x0000000000000000        0x0 /tmp/ccGmwftQ.o
+                0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .group         0x0000000000000000        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .group         0x0000000000000000        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text          0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .data          0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .bss           0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN17TetrisApplication13tt_refill_bagEv
+                0x0000000000000000       0x90 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN17TetrisApplication12tt_shape_hasEhhii
+                0x0000000000000000       0x4c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN17TetrisApplication14tt_spawn_pieceEv
+                0x0000000000000000       0x38 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN17TetrisApplication15tt_crossed_lineEv
+                0x0000000000000000       0x34 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN17TetrisApplication9tt_dangerEv
+                0x0000000000000000       0x34 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN17TetrisApplication12tt_draw_cellEiicc
+                0x0000000000000000       0x78 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN18DanmakuApplication16sh_clear_bulletsEv
+                0x0000000000000000       0x20 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN18DanmakuApplication14sh_clear_shotsEv
+                0x0000000000000000       0x24 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN18DanmakuApplication15sh_spawn_bulletEiiiic
+                0x0000000000000000       0x94 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN18DanmakuApplication24sh_spawn_velocity_bulletEiiiic
+                0x0000000000000000       0x5c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN18DanmakuApplication13sh_spawn_ringEiiiiic
+                0x0000000000000000       0xc0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN18DanmakuApplication16sh_aim_directionEiiii
+                0x0000000000000000       0x74 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN18DanmakuApplication20sh_spawn_player_shotEv
+                0x0000000000000000       0x80 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN18DanmakuApplication8sh_phaseEv
+                0x0000000000000000       0x2c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN18DanmakuApplication14sh_update_bossEv
+                0x0000000000000000       0x88 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN18DanmakuApplication18sh_draw_health_barEv
+                0x0000000000000000       0x70 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN18DanmakuApplication22sh_active_bullet_countEv
+                0x0000000000000000       0x30 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .comment       0x0000000000000000       0x3b /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
 
 Memory Configuration
 
@@ -85,269 +148,382 @@ DDR              0x000000001c000000 0x0000000001000000 xrw
 
 Linker script and memory map
 
-LOAD /tmp/ccGeOLeN.o
-LOAD /tmp/ccgz3lV7.o
-LOAD /tmp/ccwSxDLt.o
-LOAD /tmp/ccGmwftQ.o
+LOAD /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+LOAD /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+LOAD /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/002_mini_libc.o
+LOAD /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+LOAD /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
 LOAD /mnt/c/Users/liuxx/Downloads/loongson-gnu-toolchain-8.3-x86_64-loongarch32r-linux-gnusf-v2.0/bin/../lib/gcc/loongarch32r-linux-gnusf/8.3.0/libgcc.a
                 0x000000001c000000                . = ORIGIN (DDR)
 
-.text           0x000000001c000000     0x36fc
+.text           0x000000001c000000     0x58fc
  *(.text.start)
- .text.start    0x000000001c000000       0x2c /tmp/ccGeOLeN.o
+ .text.start    0x000000001c000000       0x30 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
                 0x000000001c000000                _start
  *(.text .text.*)
- .text.mmio_write32
-                0x000000001c00002c       0x30 /tmp/ccgz3lV7.o
- .text.mmio_read32
-                0x000000001c00005c       0x28 /tmp/ccgz3lV7.o
- .text.vga_addr
-                0x000000001c000084       0x44 /tmp/ccgz3lV7.o
- .text.vga_wait_idle
-                0x000000001c0000c8       0x40 /tmp/ccgz3lV7.o
- .text.LEDWrite
-                0x000000001c000108       0x3c /tmp/ccgz3lV7.o
-                0x000000001c000108                LEDWrite
- .text.LEDClear
-                0x000000001c000144       0x2c /tmp/ccgz3lV7.o
-                0x000000001c000144                LEDClear
- .text.segment_encode
-                0x000000001c000170      0x12c /tmp/ccgz3lV7.o
- .text.segment_commit
-                0x000000001c00029c       0x68 /tmp/ccgz3lV7.o
- .text.SEGWriteHex
-                0x000000001c000304      0x10c /tmp/ccgz3lV7.o
-                0x000000001c000304                SEGWriteHex
- .text.SEGWriteText
-                0x000000001c000410      0x114 /tmp/ccgz3lV7.o
-                0x000000001c000410                SEGWriteText
- .text.VGAClear
-                0x000000001c000524       0x38 /tmp/ccgz3lV7.o
-                0x000000001c000524                VGAClear
- .text.VGAInit  0x000000001c00055c       0x28 /tmp/ccgz3lV7.o
-                0x000000001c00055c                VGAInit
- .text.VGAWrite
-                0x000000001c000584       0x84 /tmp/ccgz3lV7.o
-                0x000000001c000584                VGAWrite
- .text.PS2Status
-                0x000000001c000608       0x30 /tmp/ccgz3lV7.o
-                0x000000001c000608                PS2Status
- .text.PS2ClearErrors
-                0x000000001c000638       0x34 /tmp/ccgz3lV7.o
-                0x000000001c000638                PS2ClearErrors
- .text.ps2_letter
-                0x000000001c00066c      0x120 /tmp/ccgz3lV7.o
- .text.ps2_symbol
-                0x000000001c00078c      0x26c /tmp/ccgz3lV7.o
- .text.ps2_queue
-                0x000000001c0009f8       0x94 /tmp/ccgz3lV7.o
- .text.ps2_translate_make
-                0x000000001c000a8c       0xfc /tmp/ccgz3lV7.o
- .text.ps2_process
-                0x000000001c000b88      0x200 /tmp/ccgz3lV7.o
  .text.ps2_pump
-                0x000000001c000d88       0x70 /tmp/ccgz3lV7.o
+                0x000000001c000030      0x478 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .text.VGAWrite.part.0
+                0x000000001c0004a8       0x38 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .text.PS2TryReadChar.part.2
+                0x000000001c0004e0       0x68 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .text.LEDWrite
+                0x000000001c000548        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+                0x000000001c000548                LEDWrite
+ .text.LEDClear
+                0x000000001c000554        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+                0x000000001c000554                LEDClear
+ .text.SEGWriteHex
+                0x000000001c000560       0xdc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+                0x000000001c000560                SEGWriteHex
+ .text.SEGWriteText
+                0x000000001c00063c       0xe0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+                0x000000001c00063c                SEGWriteText
+ .text.SEGClear
+                0x000000001c00071c       0x2c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+                0x000000001c00071c                SEGClear
+ .text.VGAInit  0x000000001c000748       0x20 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+                0x000000001c000748                VGAInit
+ .text.VGAWrite
+                0x000000001c000768       0x10 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+                0x000000001c000768                VGAWrite
  .text.PS2TryReadChar
-                0x000000001c000df8       0xcc /tmp/ccgz3lV7.o
-                0x000000001c000df8                PS2TryReadChar
+                0x000000001c000778        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+                0x000000001c000778                PS2TryReadChar
  .text.UARTWriteChar
-                0x000000001c000ec4       0x54 /tmp/ccgz3lV7.o
-                0x000000001c000ec4                UARTWriteChar
+                0x000000001c000784       0x28 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+                0x000000001c000784                UARTWriteChar
  .text.UARTWriteString
-                0x000000001c000f18       0x70 /tmp/ccgz3lV7.o
-                0x000000001c000f18                UARTWriteString
+                0x000000001c0007ac       0x68 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+                0x000000001c0007ac                UARTWriteString
  .text.TimerRead
-                0x000000001c000f88       0x30 /tmp/ccgz3lV7.o
-                0x000000001c000f88                TimerRead
- .text.DelayCycles
-                0x000000001c000fb8       0x4c /tmp/ccgz3lV7.o
-                0x000000001c000fb8                DelayCycles
- .text.DelayMs  0x000000001c001004       0x48 /tmp/ccgz3lV7.o
-                0x000000001c001004                DelayMs
- .text.memory_clear
-                0x000000001c00104c       0x54 /tmp/ccGmwftQ.o
- .text.screen_cache_reset
-                0x000000001c0010a0       0x84 /tmp/ccGmwftQ.o
- .text.back_clear
-                0x000000001c001124       0x84 /tmp/ccGmwftQ.o
- .text.put_char
-                0x000000001c0011a8       0x80 /tmp/ccGmwftQ.o
- .text.put_text
-                0x000000001c001228       0x70 /tmp/ccGmwftQ.o
- .text.draw_hline
-                0x000000001c001298       0x78 /tmp/ccGmwftQ.o
- .text.draw_box
-                0x000000001c001310      0x194 /tmp/ccGmwftQ.o
- .text.screen_flush
-                0x000000001c0014a4      0x154 /tmp/ccGmwftQ.o
- .text.u32_to_dec
-                0x000000001c0015f8      0x130 /tmp/ccGmwftQ.o
- .text.rng_next
-                0x000000001c001728       0x58 /tmp/ccGmwftQ.o
- .text.refill_bag
-                0x000000001c001780      0x114 /tmp/ccGmwftQ.o
- .text.take_piece
-                0x000000001c001894       0x7c /tmp/ccGmwftQ.o
- .text.shape_has
-                0x000000001c001910       0xb0 /tmp/ccGmwftQ.o
- .text.piece_fits
-                0x000000001c0019c0      0x12c /tmp/ccGmwftQ.o
- .text.spawn_piece
-                0x000000001c001aec       0x7c /tmp/ccGmwftQ.o
- .text.rotate_piece
-                0x000000001c001b68      0x154 /tmp/ccGmwftQ.o
- .text.lock_piece
-                0x000000001c001cbc      0x13c /tmp/ccGmwftQ.o
- .text.clear_full_lines
-                0x000000001c001df8      0x17c /tmp/ccGmwftQ.o
- .text.add_line_score
-                0x000000001c001f74      0x110 /tmp/ccGmwftQ.o
- .text.crossed_failure_line
-                0x000000001c002084       0x90 /tmp/ccGmwftQ.o
- .text.danger_is_near
-                0x000000001c002114       0xac /tmp/ccGmwftQ.o
- .text.draw_cell
-                0x000000001c0021c0       0x8c /tmp/ccGmwftQ.o
- .text.draw_preview_piece
-                0x000000001c00224c       0xf0 /tmp/ccGmwftQ.o
- .text.draw_game
-                0x000000001c00233c      0x654 /tmp/ccGmwftQ.o
- .text.font_rows
-                0x000000001c002990       0xb4 /tmp/ccGmwftQ.o
- .text.big_text_width
-                0x000000001c002a44       0x78 /tmp/ccGmwftQ.o
- .text.draw_big_text_centered
-                0x000000001c002abc      0x1d4 /tmp/ccGmwftQ.o
- .text.draw_start_screen
-                0x000000001c002c90      0x230 /tmp/ccGmwftQ.o
- .text.wait_for_space_start
-                0x000000001c002ec0       0x88 /tmp/ccGmwftQ.o
- .text.draw_game_over
-                0x000000001c002f48       0xf0 /tmp/ccGmwftQ.o
- .text.new_game
-                0x000000001c003038       0xa0 /tmp/ccGmwftQ.o
- .text.process_keyboard
-                0x000000001c0030d8      0x398 /tmp/ccGmwftQ.o
- .text.run_game
-                0x000000001c003470      0x1f8 /tmp/ccGmwftQ.o
- .text.main     0x000000001c003668       0x94 /tmp/ccGmwftQ.o
-                0x000000001c003668                main
+                0x000000001c000814        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+                0x000000001c000814                TimerRead
+ .text.DelayMs  0x000000001c000820       0x34 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+                0x000000001c000820                DelayMs
+ .text.__libc_init_array
+                0x000000001c000854       0xa4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+                0x000000001c000854                __libc_init_array
+ .text._ZL9parse_hexPKcPj
+                0x000000001c0008f8       0xf4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL9cmd_clearPKc
+                0x000000001c0009ec       0x28 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL9gfx_flushv
+                0x000000001c000a14       0xd4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL8str_copyPcPKci.part.0
+                0x000000001c000ae8       0x3c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL10u32_to_decjPc.part.1
+                0x000000001c000b24       0x9c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL7gfx_boxiiii.part.2
+                0x000000001c000bc0      0x11c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL9term_drawPKc
+                0x000000001c000cdc      0x31c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL13term_push_rawPKc
+                0x000000001c000ff8       0x9c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL10term_printPKc
+                0x000000001c001094       0xc0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL9cmd_aboutPKc
+                0x000000001c001154       0x34 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL9cmd_unamePKc
+                0x000000001c001188        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL8cmd_echoPKc
+                0x000000001c001194       0x14 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL8cmd_exitPKc
+                0x000000001c0011a8        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL15term_print_pairPKcS0_
+                0x000000001c0011b4       0xe4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL11cmd_historyPKc
+                0x000000001c001298       0xdc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL10cmd_uptimePKc
+                0x000000001c001374       0xc0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL9cmd_timerPKc
+                0x000000001c001434       0x6c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL16term_print_entryPKcS0_
+                0x000000001c0014a0       0xcc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL8cmd_helpPKc
+                0x000000001c00156c       0x88 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL9cmd_gamesPKc
+                0x000000001c0015f4       0x64 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL19completion_considerPKciS0_PiPS0_.part.4
+                0x000000001c001658       0x9c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL7cmd_ledPKc
+                0x000000001c0016f4      0x134 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL18term_boot_sequencev.part.6
+                0x000000001c001828       0x88 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL10cmd_rebootPKc
+                0x000000001c0018b0       0x28 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZL7cmd_segPKc
+                0x000000001c0018d8      0x100 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .text._ZN17TetrisApplication13tt_take_pieceEv
+                0x000000001c0019d8       0xcc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c0019d8                TetrisApplication::tt_take_piece()
+ .text._ZN17TetrisApplication13tt_piece_fitsEhhii
+                0x000000001c001aa4       0xa0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c001aa4                TetrisApplication::tt_piece_fits(unsigned char, unsigned char, int, int)
+ .text._ZN17TetrisApplication9tt_rotateEi
+                0x000000001c001b44       0xcc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c001b44                TetrisApplication::tt_rotate(int)
+ .text._ZN17TetrisApplication13tt_lock_pieceEv
+                0x000000001c001c10       0xac /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c001c10                TetrisApplication::tt_lock_piece()
+ .text._ZN17TetrisApplication14tt_clear_linesEv
+                0x000000001c001cbc       0xb4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c001cbc                TetrisApplication::tt_clear_lines()
+ .text._ZN17TetrisApplication12tt_add_scoreEi
+                0x000000001c001d70       0x90 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c001d70                TetrisApplication::tt_add_score(int)
+ .text._ZN17TetrisApplication15tt_draw_previewEhii
+                0x000000001c001e00       0xcc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c001e00                TetrisApplication::tt_draw_preview(unsigned char, int, int)
+ .text._ZN17TetrisApplication7tt_drawEj
+                0x000000001c001ecc      0x8e4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c001ecc                TetrisApplication::tt_draw(unsigned int)
+ .text._ZN17TetrisApplication16tt_process_inputEv
+                0x000000001c0027b0      0x218 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c0027b0                TetrisApplication::tt_process_input()
+ .text._ZN17TetrisApplication13tt_end_screenEi
+                0x000000001c0029c8      0x23c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c0029c8                TetrisApplication::tt_end_screen(int)
+ .text._ZN17TetrisApplication11tt_new_gameEv
+                0x000000001c002c04       0x7c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c002c04                TetrisApplication::tt_new_game()
+ .text._ZN17TetrisApplication3runEPKc
+                0x000000001c002c80      0x220 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c002c80                TetrisApplication::run(char const*)
+ .text._ZN18DanmakuApplication18sh_spawn_aimed_fanEiiic
+                0x000000001c002ea0      0x168 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c002ea0                DanmakuApplication::sh_spawn_aimed_fan(int, int, int, char)
+ .text._ZN18DanmakuApplication17sh_pattern_updateEv
+                0x000000001c003008      0xb0c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c003008                DanmakuApplication::sh_pattern_update()
+ .text._ZN18DanmakuApplication7sh_bombEv
+                0x000000001c003b14       0xd4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c003b14                DanmakuApplication::sh_bomb()
+ .text._ZN18DanmakuApplication16sh_process_inputEv
+                0x000000001c003be8      0x210 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c003be8                DanmakuApplication::sh_process_input()
+ .text._ZN18DanmakuApplication13sh_player_hitEv
+                0x000000001c003df8       0x98 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c003df8                DanmakuApplication::sh_player_hit()
+ .text._ZN18DanmakuApplication17sh_update_bulletsEv
+                0x000000001c003e90      0x100 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c003e90                DanmakuApplication::sh_update_bullets()
+ .text._ZN18DanmakuApplication15sh_update_shotsEv
+                0x000000001c003f90      0x1c8 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c003f90                DanmakuApplication::sh_update_shots()
+ .text._ZN18DanmakuApplication7sh_drawEv
+                0x000000001c004158      0x8b4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c004158                DanmakuApplication::sh_draw()
+ .text._ZN18DanmakuApplication13sh_end_screenEi
+                0x000000001c004a0c      0x208 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c004a0c                DanmakuApplication::sh_end_screen(int)
+ .text._ZN18DanmakuApplication11sh_new_gameEv
+                0x000000001c004c14      0x150 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c004c14                DanmakuApplication::sh_new_game()
+ .text._ZN18DanmakuApplication3runEPKc
+                0x000000001c004d64      0x2b8 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c004d64                DanmakuApplication::run(char const*)
+ .text.startup.main
+                0x000000001c00501c      0x730 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c00501c                main
+ .text.startup._GLOBAL__sub_I__ZN17TetrisApplication13tt_refill_bagEv
+                0x000000001c00574c      0x1b0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
 
-.rodata         0x000000001c0036fc      0x669
+.rodata         0x000000001c0058fc     0x10c0
  *(.rodata .rodata.*)
- .rodata.segment_encode
-                0x000000001c0036fc       0xa4 /tmp/ccgz3lV7.o
- .rodata.ps2_letter
-                0x000000001c0037a0       0xe4 /tmp/ccgz3lV7.o
- .rodata.ps2_symbol
-                0x000000001c003884      0x168 /tmp/ccgz3lV7.o
+ .rodata.ps2_pump
+                0x000000001c0058fc      0x168 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .rodata.CSWTCH.64
+                0x000000001c005a64       0x39 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ *fill*         0x000000001c005a9d        0x3 
+ .rodata.CSWTCH.63
+                0x000000001c005aa0       0x29 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ *fill*         0x000000001c005ac9        0x3 
  .rodata.hex.1208
-                0x000000001c0039ec       0x11 /tmp/ccgz3lV7.o
- *fill*         0x000000001c0039fd        0x3 
- .rodata.g_shapes
-                0x000000001c003a00       0x38 /tmp/ccGmwftQ.o
- .rodata.g_piece_name
-                0x000000001c003a38        0x7 /tmp/ccGmwftQ.o
- *fill*         0x000000001c003a3f        0x1 
- .rodata        0x000000001c003a40      0x265 /tmp/ccGmwftQ.o
- *fill*         0x000000001c003ca5        0x3 
- .rodata.font_rows
-                0x000000001c003ca8       0x50 /tmp/ccGmwftQ.o
- .rodata.kicks.1298
-                0x000000001c003cf8       0x14 /tmp/ccGmwftQ.o
- .rodata.base_score.1344
-                0x000000001c003d0c       0x14 /tmp/ccGmwftQ.o
- .rodata.P.1431
-                0x000000001c003d20        0x5 /tmp/ccGmwftQ.o
- *fill*         0x000000001c003d25        0x3 
- .rodata.R.1432
-                0x000000001c003d28        0x5 /tmp/ccGmwftQ.o
- *fill*         0x000000001c003d2d        0x3 
- .rodata.E.1433
-                0x000000001c003d30        0x5 /tmp/ccGmwftQ.o
- *fill*         0x000000001c003d35        0x3 
- .rodata.S.1434
-                0x000000001c003d38        0x5 /tmp/ccGmwftQ.o
- *fill*         0x000000001c003d3d        0x3 
- .rodata.A.1435
-                0x000000001c003d40        0x5 /tmp/ccGmwftQ.o
- *fill*         0x000000001c003d45        0x3 
- .rodata.C.1436
-                0x000000001c003d48        0x5 /tmp/ccGmwftQ.o
- *fill*         0x000000001c003d4d        0x3 
- .rodata.T.1437
-                0x000000001c003d50        0x5 /tmp/ccGmwftQ.o
- *fill*         0x000000001c003d55        0x3 
- .rodata.O.1438
-                0x000000001c003d58        0x5 /tmp/ccGmwftQ.o
- *fill*         0x000000001c003d5d        0x3 
- .rodata.blank.1439
-                0x000000001c003d60        0x5 /tmp/ccGmwftQ.o
+                0x000000001c005acc       0x11 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ *fill*         0x000000001c005add        0x3 
+ .rodata._ZL9term_drawPKc.str1.4
+                0x000000001c005ae0       0xa3 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c005b83        0x1 
+ .rodata._ZL9cmd_aboutPKc.str1.4
+                0x000000001c005b84       0xc4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata._ZL9cmd_unamePKc.str1.4
+                0x000000001c005c48       0x34 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata._ZL8cmd_echoPKc.str1.4
+                0x000000001c005c7c       0x34 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                                          0x1 (size before relaxing)
+ .rodata._ZL8cmd_exitPKc.str1.4
+                0x000000001c005c7c       0x48 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata._ZL11cmd_historyPKc.str1.4
+                0x000000001c005cc4       0x14 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata._ZL10cmd_uptimePKc.str1.4
+                0x000000001c005cd8       0x27 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c005cff        0x1 
+ .rodata._ZL9cmd_timerPKc.str1.4
+                0x000000001c005d00        0xf /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c005d0f        0x1 
+ .rodata._ZL8cmd_helpPKc.str1.4
+                0x000000001c005d10       0x75 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c005d85        0x3 
+ .rodata._ZL9cmd_gamesPKc.str1.4
+                0x000000001c005d88       0x2b /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c005db3        0x1 
+ .rodata._ZL7cmd_ledPKc.str1.4
+                0x000000001c005db4       0x4f /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c005e03        0x1 
+ .rodata._ZL18term_boot_sequencev.part.6.str1.4
+                0x000000001c005e04       0x4a /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c005e4e        0x2 
+ .rodata._ZL7cmd_segPKc.str1.4
+                0x000000001c005e50       0xe4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata._ZN17TetrisApplication7tt_drawEj.str1.4
+                0x000000001c005f34      0x153 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c006087        0x1 
+ .rodata._ZN17TetrisApplication13tt_end_screenEi.str1.4
+                0x000000001c006088       0x35 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c0060bd        0x3 
+ .rodata._ZN17TetrisApplication3runEPKc.str1.4
+                0x000000001c0060c0        0x9 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c0060c9        0x3 
+ .rodata._ZN18DanmakuApplication7sh_drawEv.str1.4
+                0x000000001c0060cc       0xb1 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c00617d        0x3 
+ .rodata._ZN18DanmakuApplication13sh_end_screenEi.str1.4
+                0x000000001c006180       0x6b /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c0061eb        0x1 
+ .rodata._ZN18DanmakuApplication3runEPKc.str1.4
+                0x000000001c0061ec        0x9 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c0061f5        0x3 
+ .rodata.main.str1.4
+                0x000000001c0061f8       0xad /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c0062a5        0x3 
+ .rodata._GLOBAL__sub_I__ZN17TetrisApplication13tt_refill_bagEv.str1.4
+                0x000000001c0062a8      0x174 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata._ZTV17TetrisApplication
+                0x000000001c00641c        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c00641c                vtable for TetrisApplication
+ .rodata._ZTV18DanmakuApplication
+                0x000000001c006428        0xc /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c006428                vtable for DanmakuApplication
+ .rodata._ZL22g_application_registry
+                0x000000001c006434        0x8 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata._ZL8sh_dir_y
+                0x000000001c00643c       0x40 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata._ZL8sh_dir_x
+                0x000000001c00647c       0x40 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata._ZZN17TetrisApplication12tt_add_scoreEiE4base
+                0x000000001c0064bc       0x14 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata._ZZN17TetrisApplication9tt_rotateEiE5kicks
+                0x000000001c0064d0       0x14 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata._ZL13tt_piece_name
+                0x000000001c0064e4        0x7 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c0064eb        0x1 
+ .rodata._ZL9tt_shapes
+                0x000000001c0064ec       0x38 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata.str1.4
+                0x000000001c006524      0x3c0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                                        0x3be (size before relaxing)
+ .rodata._ZL18g_builtin_commands
+                0x000000001c0068e4       0x9c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata._ZZL18term_boot_sequencevE5lines
+                0x000000001c006980       0x24 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .rodata._ZZL10u32_to_hexjPcE6digits
+                0x000000001c0069a4       0x11 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ *fill*         0x000000001c0069b5        0x3 
+ .rodata.cst4   0x000000001c0069b8        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
 
-.rela.dyn       0x000000001c003d68        0x0
- .rela.rodata.segment_encode
-                0x000000001c003d68        0x0 /tmp/ccGeOLeN.o
- .rela.rodata.ps2_letter
-                0x000000001c003d68        0x0 /tmp/ccGeOLeN.o
- .rela.rodata.ps2_symbol
-                0x000000001c003d68        0x0 /tmp/ccGeOLeN.o
- .rela.rodata.font_rows
-                0x000000001c003d68        0x0 /tmp/ccGeOLeN.o
+.rela.dyn       0x000000001c0069bc        0x0
+ .rela.rodata.ps2_pump
+                0x000000001c0069bc        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .rela.got      0x000000001c0069bc        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .rela.init_array
+                0x000000001c0069bc        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .rela.rodata._ZTV17TetrisApplication
+                0x000000001c0069bc        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .rela.rodata._ZTV18DanmakuApplication
+                0x000000001c0069bc        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .rela.rodata._ZL22g_application_registry
+                0x000000001c0069bc        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .rela.rodata._ZL18g_builtin_commands
+                0x000000001c0069bc        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .rela.rodata._ZZL18term_boot_sequencevE5lines
+                0x000000001c0069bc        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .rela.rodata.cst4
+                0x000000001c0069bc        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
 
-.data
+.preinit_array  0x000000001c0069bc        0x0
+                0x000000001c0069bc                PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                0x000000001c0069bc                PROVIDE (__preinit_array_end = .)
+
+.init_array     0x000000001c0069bc        0x4
+                0x000000001c0069bc                PROVIDE (__init_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.init_array.*))
+ *(.init_array)
+ .init_array    0x000000001c0069bc        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                0x000000001c0069c0                PROVIDE (__init_array_end = .)
+
+.data           0x000000001c0069c0        0x4
  *(.data .data.*)
+ .data._ZL11g_rng_state
+                0x000000001c0069c0        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
  *(.sdata .sdata.*)
-                0x000000001c003d68                . = ALIGN (0x4)
-                0x000000001c003d68                __bss_start = .
 
-.bss            0x000000001c003d68     0x13f9
+.got            0x000000001c0069c4       0x14
+ .got           0x000000001c0069c4       0x14 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+                0x000000001c0069c4                _GLOBAL_OFFSET_TABLE_
+
+.got.plt        0x000000001c0069d8        0x0
+ .got.plt       0x000000001c0069d8        0x0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+                0x000000001c0069d8                . = ALIGN (0x4)
+                0x000000001c0069d8                __bss_start = .
+
+.bss            0x000000001c0069d8     0x32c8
  *(.bss .bss.*)
- .bss.segment_words
-                0x000000001c003d68        0x8 /tmp/ccgz3lV7.o
- .bss.ps2_break
-                0x000000001c003d70        0x1 /tmp/ccgz3lV7.o
- .bss.ps2_extended
-                0x000000001c003d71        0x1 /tmp/ccgz3lV7.o
- .bss.ps2_left_shift
-                0x000000001c003d72        0x1 /tmp/ccgz3lV7.o
- .bss.ps2_right_shift
-                0x000000001c003d73        0x1 /tmp/ccgz3lV7.o
- .bss.ps2_caps_lock
-                0x000000001c003d74        0x1 /tmp/ccgz3lV7.o
- *fill*         0x000000001c003d75        0x3 
- .bss.ps2_chars
-                0x000000001c003d78       0x10 /tmp/ccgz3lV7.o
- .bss.ps2_q_read
-                0x000000001c003d88        0x1 /tmp/ccgz3lV7.o
  .bss.ps2_q_write
-                0x000000001c003d89        0x1 /tmp/ccgz3lV7.o
- *fill*         0x000000001c003d8a        0x2 
- .bss.g_board   0x000000001c003d8c       0xf0 /tmp/ccGmwftQ.o
- .bss.g_front   0x000000001c003e7c      0x960 /tmp/ccGmwftQ.o
- .bss.g_back    0x000000001c0047dc      0x960 /tmp/ccGmwftQ.o
- .bss.g_rng_state
-                0x000000001c00513c        0x4 /tmp/ccGmwftQ.o
- .bss.g_bag     0x000000001c005140        0x7 /tmp/ccGmwftQ.o
- .bss.g_bag_pos
-                0x000000001c005147        0x1 /tmp/ccGmwftQ.o
- .bss.g_piece   0x000000001c005148        0x1 /tmp/ccGmwftQ.o
- .bss.g_next_piece
-                0x000000001c005149        0x1 /tmp/ccGmwftQ.o
- .bss.g_rotation
-                0x000000001c00514a        0x1 /tmp/ccGmwftQ.o
- *fill*         0x000000001c00514b        0x1 
- .bss.g_piece_x
-                0x000000001c00514c        0x4 /tmp/ccGmwftQ.o
- .bss.g_piece_y
-                0x000000001c005150        0x4 /tmp/ccGmwftQ.o
- .bss.g_score   0x000000001c005154        0x4 /tmp/ccGmwftQ.o
- .bss.g_lines   0x000000001c005158        0x4 /tmp/ccGmwftQ.o
- .bss.g_level   0x000000001c00515c        0x4 /tmp/ccGmwftQ.o
- .bss.g_paused  0x000000001c005160        0x1 /tmp/ccGmwftQ.o
+                0x000000001c0069d8        0x1 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .bss.ps2_q_read
+                0x000000001c0069d9        0x1 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ *fill*         0x000000001c0069da        0x2 
+ .bss.ps2_chars
+                0x000000001c0069dc       0x10 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .bss.ps2_caps_lock
+                0x000000001c0069ec        0x1 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .bss.ps2_right_shift
+                0x000000001c0069ed        0x1 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .bss.ps2_left_shift
+                0x000000001c0069ee        0x1 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .bss.ps2_extended
+                0x000000001c0069ef        0x1 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .bss.ps2_break
+                0x000000001c0069f0        0x1 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ *fill*         0x000000001c0069f1        0x3 
+ .bss.segment_words
+                0x000000001c0069f4        0x8 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .bss._ZL21g_danmaku_application
+                0x000000001c0069fc     0x1698 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .bss._ZL20g_tetris_application
+                0x000000001c008094      0x138 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .bss._ZL18g_shell_start_tick
+                0x000000001c0081cc        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .bss._ZL14g_history_next
+                0x000000001c0081d0        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .bss._ZL15g_history_count
+                0x000000001c0081d4        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .bss._ZL9g_history
+                0x000000001c0081d8      0x1c8 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .bss._ZL11g_term_used
+                0x000000001c0083a0        0x4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .bss._ZL12g_term_lines
+                0x000000001c0083a4      0x63c /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .bss._ZL6g_back
+                0x000000001c0089e0      0x960 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+ .bss._ZL7g_front
+                0x000000001c009340      0x960 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
  *(.sbss .sbss.*)
  *(COMMON)
-                0x000000001c005164                . = ALIGN (0x4)
-                0x000000001c005164                __bss_end = .
+                0x000000001c009ca0                . = ALIGN (0x4)
+                0x000000001c009ca0                __bss_end = .
                 0x0000000000000001                ASSERT ((__bss_end <= 0x1cfff000), application overlaps the stack)
                 [!provide]                        PROVIDE (__stack_top = 0x1cfff000)
 
@@ -355,4 +531,59 @@ LOAD /mnt/c/Users/liuxx/Downloads/loongson-gnu-toolchain-8.3-x86_64-loongarch32r
  *(.comment)
  *(.note*)
  *(.eh_frame*)
-OUTPUT(/mnt/c/Users/liuxx/Desktop/small_term/NAND_writer/compiler/build/app.elf elf32-loongarch)
+ *(.gcc_except_table*)
+ *(.fini_array*)
+ *(.dtors*)
+OUTPUT(/mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/app.elf elf32-loongarch)
+
+.debug_line     0x0000000000000000     0x66a6
+ .debug_line    0x0000000000000000       0x7e /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .debug_line    0x000000000000007e     0x10ba /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .debug_line    0x0000000000001138      0x134 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .debug_line    0x000000000000126c     0x543a /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+
+.debug_info     0x0000000000000000     0xaa42
+ .debug_info    0x0000000000000000       0x26 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .debug_info    0x0000000000000026     0x17e0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .debug_info    0x0000000000001806      0x172 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .debug_info    0x0000000000001978     0x90ca /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+
+.debug_abbrev   0x0000000000000000      0xdba
+ .debug_abbrev  0x0000000000000000       0x14 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .debug_abbrev  0x0000000000000014      0x4c5 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .debug_abbrev  0x00000000000004d9      0x132 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .debug_abbrev  0x000000000000060b      0x7af /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+
+.debug_aranges  0x0000000000000000      0x398
+ .debug_aranges
+                0x0000000000000000       0x20 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .debug_aranges
+                0x0000000000000020      0x110 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .debug_aranges
+                0x0000000000000130       0x38 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .debug_aranges
+                0x0000000000000168      0x230 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+
+.debug_str      0x0000000000000000     0x1c61
+ .debug_str     0x0000000000000000       0x8f /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/000_crt0.o
+ .debug_str     0x000000000000008f      0x4be /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+                                        0x55b (size before relaxing)
+ .debug_str     0x000000000000054d       0xfd /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+                                        0x277 (size before relaxing)
+ .debug_str     0x000000000000064a     0x1617 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+                                       0x1868 (size before relaxing)
+
+.debug_loc      0x0000000000000000     0xb784
+ .debug_loc     0x0000000000000000     0x137d /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .debug_loc     0x000000000000137d       0xa4 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .debug_loc     0x0000000000001421     0xa363 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+
+.debug_ranges   0x0000000000000000     0x27a8
+ .debug_ranges  0x0000000000000000      0x778 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .debug_ranges  0x0000000000000778       0x28 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .debug_ranges  0x00000000000007a0     0x2008 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
+
+.debug_frame    0x0000000000000000      0xcb8
+ .debug_frame   0x0000000000000000      0x364 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/001_board.o
+ .debug_frame   0x0000000000000364       0x64 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/003_cpp_runtime.o
+ .debug_frame   0x00000000000003c8      0x8f0 /mnt/c/Users/liuxx/AppData/Local/Temp/nand-app-build-t64o_yjs/004_editor_main.o
